@@ -157,9 +157,13 @@
 
 /* Compact: frame bleeds edge to edge as a 4:5 window; panel below. */
 @media (max-width: 899px) {
-  .stage { display: block; min-height: 0; padding-top: calc(var(--header-h) + 16px); }
-  .media { display: block; }
-  .layers { aspect-ratio: 4 / 5; max-height: 76svh; margin-inline: calc(var(--margin) * -1); width: auto; box-shadow: none; }
+  .stage { display: flex; flex-direction: column; align-items: stretch; min-height: 0; padding-top: calc(var(--header-h) + 16px); }
+  /* Reading order on phones/tablets: photo, then title and readout, then the selector. */
+  .media { display: contents; }
+  .layers { order: 1; }
+  .panel { order: 2; }
+  .selector { order: 3; }
+  .layers { aspect-ratio: 4 / 5; max-height: 76svh; margin-inline: calc(var(--margin) * -1); width: calc(100% + var(--margin) * 2); box-shadow: none; }
   .selector { margin-top: 1rem; }
   .panel { padding-top: 28px; }
   .arc { justify-self: center; }

@@ -229,3 +229,6 @@
   visibility: hidden;
   pointer-events: none;
 }
+
+/* Keep the footer labels on one line at 360 px ("THE ARRIVAL" wrapped). */
+.meta .label { white-space: nowrap; }

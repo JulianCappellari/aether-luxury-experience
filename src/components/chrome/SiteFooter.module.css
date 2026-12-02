@@ -59,3 +59,8 @@
   .cols { grid-template-columns: 1fr; }
   .links { justify-items: start; }
 }
+
+/* The water reflection needs width to read; on phones it only muddies the tagline. */
+@media (max-width: 767px) {
+  .reflection { display: none; }
+}

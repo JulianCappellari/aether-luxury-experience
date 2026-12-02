@@ -32,9 +32,10 @@ export function SiteFooter() {
         // Water reflection: turbulence drifts while the footer is on screen; scroll velocity swells the ripples.
         const turb = q('feTurbulence')[0];
         const disp = q('feDisplacementMap')[0];
-        if (turb && disp) {
+        if (turb && disp && window.matchMedia('(min-width: 768px)').matches) {
           const drift = gsap.to(turb, { attr: { baseFrequency: '0.006 0.09' }, duration: 5, ease: 'sine.inOut', yoyo: true, repeat: -1, paused: true });
-          const scale = gsap.quickTo(disp, 'attr:scale' as string, { duration: 0.6, ease: 'power3' });
+          const proxy = { s: 10 };
+          const scale = gsap.quickTo(proxy, 's', { duration: 0.6, ease: 'power3', onUpdate: () => disp.setAttribute('scale', String(proxy.s)) });
           const off = onVelocity((v) => scale(10 + Math.min(40, Math.abs(v) * 1.4)));
           const st = ScrollTrigger.create({ trigger: root.current, start: 'top bottom', end: 'bottom top', onToggle: (self) => { if (self.isActive) drift.play(); else drift.pause(); } });
           return () => { off(); st.kill(); drift.kill(); };
