@@ -1,0 +1,94 @@
+{
+  "asset": "D01",
+  "viewBox": [
+    0,
+    0,
+    900,
+    640
+  ],
+  "orientation": "north-up",
+  "coordinateSpace": "intrinsic SVG viewBox",
+  "units": "m",
+  "origin": [
+    90,
+    124
+  ],
+  "pixelsPerMeter": 24,
+  "hotspots": [
+    {
+      "id": "suite",
+      "label": "Suite",
+      "point": [
+        186,
+        281
+      ],
+      "meters": [
+        4,
+        6.542
+      ],
+      "asset": "I03",
+      "thumbnail": "T03",
+      "description": "West wing with a single recessed lake window."
+    },
+    {
+      "id": "living",
+      "label": "Living",
+      "point": [
+        366,
+        285
+      ],
+      "meters": [
+        11.5,
+        6.708
+      ],
+      "asset": "I01",
+      "thumbnail": "T01",
+      "description": "Linen and graphite stone behind the bronze glazing."
+    },
+    {
+      "id": "kitchen",
+      "label": "Kitchen & dining",
+      "point": [
+        534,
+        281
+      ],
+      "meters": [
+        18.5,
+        6.542
+      ],
+      "asset": "I02",
+      "thumbnail": "T02",
+      "description": "Walnut island and limestone floor along the lake façade."
+    },
+    {
+      "id": "terrace",
+      "label": "Terrace",
+      "point": [
+        450,
+        416
+      ],
+      "meters": [
+        15,
+        12.167
+      ],
+      "asset": "A02",
+      "thumbnail": "T04",
+      "description": "Continuous stone deck between the pavilion and water."
+    },
+    {
+      "id": "pool",
+      "label": "Infinity pool",
+      "point": [
+        522,
+        506
+      ],
+      "meters": [
+        18,
+        15.917
+      ],
+      "asset": "H01",
+      "thumbnail": "T05",
+      "description": "Long edge parallel to the façade, facing the lake."
+    }
+  ]
+}

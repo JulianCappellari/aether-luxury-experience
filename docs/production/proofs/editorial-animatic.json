@@ -1,0 +1,110 @@
+{
+  "id": "Q01",
+  "path": "docs/production/proofs/editorial-animatic.mp4",
+  "status": "FINAL",
+  "type": "editorial-still-cut-animatic",
+  "scope": "production review only",
+  "aspectRatio": "16:9",
+  "posterAsset": "P01",
+  "mobile": null,
+  "fallback": "docs/production/proofs/contact-sheet.jpg",
+  "license": "Original editorial montage of AETHER ImageGen outputs and D01.",
+  "video": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "25/1",
+        "nb_frames": "625"
+      }
+    ],
+    "format": {
+      "duration": "25.000000",
+      "size": "2526274"
+    }
+  },
+  "shots": [
+    {
+      "chapter": "01",
+      "asset": "H01",
+      "frames": 90,
+      "seconds": 3.6
+    },
+    {
+      "chapter": "02",
+      "asset": "A01",
+      "frames": 54,
+      "seconds": 2.16
+    },
+    {
+      "chapter": "02",
+      "asset": "A02",
+      "frames": 46,
+      "seconds": 1.84
+    },
+    {
+      "chapter": "03",
+      "asset": "I01",
+      "frames": 65,
+      "seconds": 2.6
+    },
+    {
+      "chapter": "03",
+      "asset": "I03",
+      "frames": 50,
+      "seconds": 2.0
+    },
+    {
+      "chapter": "04",
+      "asset": "L01",
+      "frames": 24,
+      "seconds": 0.96
+    },
+    {
+      "chapter": "04",
+      "asset": "L02",
+      "frames": 24,
+      "seconds": 0.96
+    },
+    {
+      "chapter": "04",
+      "asset": "L03",
+      "frames": 24,
+      "seconds": 0.96
+    },
+    {
+      "chapter": "04",
+      "asset": "L04",
+      "frames": 30,
+      "seconds": 1.2
+    },
+    {
+      "chapter": "05",
+      "asset": "M01",
+      "frames": 35,
+      "seconds": 1.4
+    },
+    {
+      "chapter": "05",
+      "asset": "M03",
+      "frames": 35,
+      "seconds": 1.4
+    },
+    {
+      "chapter": "06",
+      "asset": "D01",
+      "frames": 65,
+      "seconds": 2.6
+    },
+    {
+      "chapter": "07",
+      "asset": "C01",
+      "frames": 83,
+      "seconds": 3.32
+    }
+  ]
+}

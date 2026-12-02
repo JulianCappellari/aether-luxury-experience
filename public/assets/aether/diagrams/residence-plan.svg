@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" role="img" aria-labelledby="title description">
+  <title id="title">Vesper Lake Residence — illustrative plan</title>
+  <desc id="description">North is up. The suite sits at the west end, and the entry is in the east. Behind the living and dining pavilion is a north corridor. The south terrace and single infinity pool face the lake.</desc>
+  <defs>
+    <pattern id="stone" width="15" height="15" patternUnits="userSpaceOnUse">
+      <path d="M0 14.5h15" stroke="#8C7053" stroke-opacity=".18"/>
+    </pattern>
+    <pattern id="water" width="38" height="10" patternUnits="userSpaceOnUse">
+      <path d="M1 8h16m10-5h10" stroke="#D3DFDB" stroke-opacity=".31"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="640" fill="#F3EBDF"/>
+  <g fill="#171A18">
+    <text x="90" y="52" font-family="Georgia,serif" font-size="31">Vesper Lake Residence</text>
+    <text x="91" y="79" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.7">ILLUSTRATIVE PLAN</text>
+  </g>
+  <g stroke="#8C7053" stroke-width="1" fill="none">
+    <path d="M90 100v14m720-14v14M90 107h324m72 0h324"/>
+    <path d="M64 124h16m-16 240h16M72 124v93m0 52v95"/>
+  </g>
+  <g fill="#554739" font-family="Arial,sans-serif" font-size="15" text-anchor="middle">
+    <text x="450" y="112">30 m</text>
+    <text x="72" y="249" transform="rotate(-90 72 249)">10 m</text>
+  </g>
+  <rect x="90" y="124" width="192" height="240" fill="#D4C6B4"/>
+  <rect x="282" y="124" width="336" height="72" fill="#E4D9C9"/>
+  <rect x="282" y="196" width="168" height="168" fill="#EBE1D2"/>
+  <rect x="450" y="196" width="168" height="168" fill="#E4D7C2"/>
+  <rect x="618" y="124" width="192" height="240" fill="#C6B6A0"/>
+  <rect x="618" y="124" width="192" height="240" fill="url(#stone)"/>
+  <rect x="90" y="364" width="720" height="120" fill="#E1D4BD"/>
+  <rect x="90" y="364" width="720" height="120" fill="url(#stone)"/>
+  <rect x="306" y="484" width="432" height="84" fill="#637777"/>
+  <rect x="306" y="484" width="432" height="84" fill="url(#water)"/>
+  <g fill="none" stroke="#51483E" stroke-width="2">
+    <path d="M90 364V124h590m57 0h73v240H90v120h720V364"/>
+    <path d="M282 124v22m0 31v187m336-240v22m0 31v187"/>
+    <path d="M282 196h51m47 0h105m47 0h86M450 269v95" stroke-opacity=".36"/>
+    <path d="M306 568v-84h432v84H306"/>
+    <path d="M106 568h162m502 0h40" stroke="#8FA19B" stroke-opacity=".7"/>
+  </g>
+  <g fill="none" stroke="#5B7371" stroke-width="3">
+    <path d="M129 364h107m53 0h322"/>
+    <path d="M289 369h322m-482 0h107" stroke-width="1"/>
+    <path d="M318 359v13m50-13v13m50-13v13m50-13v13m50-13v13m50-13v13" stroke-width="1.5"/>
+  </g>
+  <g fill="none" stroke="#8C7053" stroke-opacity=".44" stroke-width="1.4">
+    <rect x="116" y="190" width="73" height="64" rx="3"/>
+    <path d="M127 190v64m9-55h23v19h-23zm0 28h23v19h-23z"/>
+    <rect x="305" y="213" width="121" height="23" rx="4"/>
+    <path d="M344 213v23m40-23v23"/>
+    <rect x="330" y="246" width="70" height="17" rx="3"/>
+    <rect x="478" y="214" width="111" height="24" rx="2"/>
+    <path d="M505 226h37m7-7h16v14h-16z"/>
+    <path d="M685 184h106m-106 10h106m-106 10h106"/>
+  </g>
+  <g fill="#171A18" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" letter-spacing=".45">
+    <text x="186" y="340">SUITE</text>
+    <text x="450" y="167">GALLERY</text>
+    <text x="366" y="340">LIVING</text>
+    <text x="534" y="340">KITCHEN &amp; DINING</text>
+    <text x="714" y="340">ENTRY &amp; SERVICE</text>
+    <text x="450" y="455">TERRACE</text>
+    <text x="522" y="547" fill="#FFFFFF">INFINITY POOL</text>
+    <text x="450" y="606" fill="#455148" letter-spacing="3">VESPER LAKE · SOUTH</text>
+  </g>
+  <g fill="none" stroke="#51483E" stroke-width="1.5" stroke-linecap="round">
+    <path d="M708 86v29m-5-6 5 6 5-6"/>
+    <path d="M834 86V58m-5 6 5-6 5 6"/>
+    <path d="M90 606v-5h120v5m-60 0v-5"/>
+  </g>
+  <g fill="#51483E" font-family="Arial,sans-serif" font-size="13">
+    <text x="708" y="79" text-anchor="middle">Arrival</text>
+    <text x="834" y="50" text-anchor="middle">N</text>
+    <text x="90" y="623">0</text>
+    <text x="210" y="623" text-anchor="end">5 m</text>
+    <text x="810" y="623" text-anchor="end">Fictional dimensions</text>
+  </g>
+</svg>

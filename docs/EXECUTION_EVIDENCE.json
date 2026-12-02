@@ -1,0 +1,266 @@
+{
+  "suite_version": "2.3.2",
+  "project_type": "landing",
+  "experience_mode": "showcase",
+  "capabilities": {
+    "has_ui": true,
+    "has_api_or_storage": false,
+    "creative_showcase": true,
+    "uses_gsap_plugins": true,
+    "uses_webgl": true,
+    "has_generated_assets": true,
+    "has_narrative_motion": true,
+    "selects_component_base": false
+  },
+  "skills_read": [
+    {
+      "name": "project-architect",
+      "references": [
+        "routing.md",
+        "workflow-and-gates.md",
+        "security-and-autonomy.md",
+        "fidelity-contract.md",
+        "execution-evidence.md"
+      ]
+    },
+    {
+      "name": "product-engineering",
+      "references": [
+        "product-and-mvp.md",
+        "architecture-and-stack.md"
+      ]
+    },
+    {
+      "name": "premium-ux-ui",
+      "references": [
+        "design-principles.md",
+        "creative-quality-bar.md",
+        "component-selection.md",
+        "tool-catalog.md"
+      ]
+    },
+    {
+      "name": "creative-motion",
+      "references": [
+        "creative-showcase-protocol.md",
+        "motion-choice.md",
+        "gsap-advanced.md",
+        "webgl-3d.md"
+      ]
+    },
+    {
+      "name": "visual-production",
+      "references": [
+        "asset-pipelines.md",
+        "asset-checklist.md",
+        "availability-and-asset-policy.md"
+      ]
+    },
+    {
+      "name": "quality-security",
+      "references": [
+        "verification-gates.md",
+        "security-review.md",
+        "visual-acceptance.md",
+        "performance-gates.md",
+        "visual-quality-rubric.md"
+      ]
+    },
+    {
+      "name": "project-memory-bridge",
+      "references": []
+    }
+  ],
+  "artifacts": {
+    "product": "docs/PRODUCT.md",
+    "design": "docs/DESIGN.md",
+    "storyboard": "docs/STORYBOARD.md",
+    "engineering": "docs/ENGINEERING.md",
+    "performance": "docs/PERFORMANCE.md",
+    "accessibility": "docs/ACCESSIBILITY.md",
+    "visual_review": "docs/visual-review/REVIEW.md",
+    "production_design": "docs/production/ART_DIRECTION.md",
+    "production_storyboard": "docs/production/STORYBOARD.md",
+    "manifest": "docs/production/ASSET_MANIFEST.json"
+  },
+  "decisions": {
+    "visual_pipeline": "A",
+    "visual_production": "Pipeline A con medios FINAL de Codex (16 fotos, SVG, S01, D03); sin nuevos assets generados; WebGL (Three.js) solo como shader sobre fotos reales; V01–V05 siguen BLOCKED y no se simulan.",
+    "art_direction": "La línea habitable: la losa de 30 m entre roca y lago organiza preloader, aperturas, cortes y cierre.",
+    "webgl_justification": "Hero vivo (parallax por profundidad aproximada, dolly, grano) y frente de luz entre estudios reales; DOM como LCP/fallback; sin primitivas 3D. Maqueta 3D (R3F) para estudio solar continuo que las fotos no pueden mostrar; abstracta, con plano como alternativa.",
+    "stack": "Next.js 16 export estático, React 19, TS, CSS Modules, GSAP 3.15 + 11 plugins, Lenis, Three.js + R3F + Drei + postprocessing (lazy), Motion, Embla, Howler (lazy), Fontsource"
+  },
+  "visual_review": {
+    "captures": [
+      "docs/visual-review/hero-1920.png",
+      "docs/visual-review/hero-1440.png",
+      "docs/visual-review/hero-1024.png",
+      "docs/visual-review/hero-768.png",
+      "docs/visual-review/hero-390.png",
+      "docs/visual-review/ch02-elevation-1440.png",
+      "docs/visual-review/ch03-stage-1440.png",
+      "docs/visual-review/ch04-light-1440.png",
+      "docs/visual-review/ch05-materials-1440.png",
+      "docs/visual-review/ch06-plan-1440.png",
+      "docs/visual-review/ch07-strip-1440.png",
+      "docs/visual-review/ch07-errors-390.png",
+      "docs/visual-review/ch07-success-1440.png",
+      "docs/visual-review/reduced-hero-390.png",
+      "docs/visual-review/nojs-hero-1440.png",
+      "docs/visual-review/ch06-model-golden.png",
+      "docs/visual-review/ch06-model-night.png",
+      "docs/visual-review/ch06-model-aerial.png",
+      "docs/visual-review/ch03-intro-390.png"
+    ],
+    "motion_frames": [
+      "docs/visual-review/motion-hero-intro-p1-preloader.png",
+      "docs/visual-review/motion-hero-intro-p2-morph.png",
+      "docs/visual-review/motion-hero-intro-p3-split.png",
+      "docs/visual-review/motion-hero-intro-t1-mid.png",
+      "docs/visual-review/motion-hero-intro-t1-end.png",
+      "docs/visual-review/motion-hero-exit-start.png",
+      "docs/visual-review/motion-hero-exit-mid.png",
+      "docs/visual-review/motion-hero-exit-end.png",
+      "docs/visual-review/motion-interiors-wipe1-start.png",
+      "docs/visual-review/motion-interiors-wipe1-mid.png",
+      "docs/visual-review/motion-interiors-wipe1-end.png",
+      "docs/visual-review/frames-light-00.png",
+      "docs/visual-review/frames-light-04.png",
+      "docs/visual-review/frames-light-11.png",
+      "docs/visual-review/motion-crafted-start.png",
+      "docs/visual-review/motion-crafted-mid.png",
+      "docs/visual-review/motion-crafted-end.png",
+      "docs/visual-review/motion-flip-open-mid.png",
+      "docs/visual-review/motion-flip-open-end.png"
+    ],
+    "rounds": 4,
+    "blockers_open": 0,
+    "quality_issues_open": [
+      "Marquee sin botón de pausa (decorativo, aria-hidden, reduced-motion lo detiene)",
+      "Cursor personalizado sin interruptor"
+    ]
+  },
+  "scope_exclusions": [
+    "No existe API, almacenamiento ni cuentas: el formulario es una demostración que no transmite ni guarda datos.",
+    "Sin despliegue ni dominio (no autorizado en este encargo)."
+  ],
+  "checks": [
+    {
+      "name": "typecheck",
+      "status": "PASS",
+      "evidence": "npx tsc --noEmit sin errores"
+    },
+    {
+      "name": "lint",
+      "status": "PASS",
+      "evidence": "npx eslint . (next core-web-vitals + typescript) sin errores"
+    },
+    {
+      "name": "unit-tests",
+      "status": "PASS",
+      "evidence": "Vitest: 124 tests (assets vs manifiesto, geometría, luz, sol 41° S, validación)"
+    },
+    {
+      "name": "build",
+      "status": "PASS",
+      "evidence": "next build export estático: rutas /, /privacy, /_not-found"
+    },
+    {
+      "name": "e2e",
+      "status": "PASS",
+      "evidence": "Playwright con Chrome instalado: 32 pasan, 2 omitidos por plataforma (desktop 1440 + Pixel 7): flujos, teclado, maqueta 3D y slider, sol arrastrable, swipe táctil CDP, carrusel, sonido, Flip, preloader, reduced-motion, sin JS, axe"
+    },
+    {
+      "name": "visual-inspection",
+      "status": "PASS",
+      "evidence": "visual-acceptance en 1920/1440/1024/768/390, teclado y consola sin errores (scripts/capture.mjs)"
+    },
+    {
+      "name": "visual-quality",
+      "status": "PASS",
+      "evidence": "docs/visual-review/REVIEW.md: S1–S12 sobre capturas reales, 4 rondas, 0 bloqueantes"
+    },
+    {
+      "name": "motion-review",
+      "status": "PASS",
+      "evidence": "docs/visual-review/REVIEW.md: D1–D10 con fotogramas inicio/medio/fin de preloader, hero, interiores, luz (12 frames), detalles y Flip"
+    },
+    {
+      "name": "accessibility",
+      "status": "PASS",
+      "evidence": "axe wcag2a/aa/21/22 sin serias/críticas en desktop y móvil; teclado E2E; lectores de pantalla reales NOT_RUN (docs/ACCESSIBILITY.md)"
+    },
+    {
+      "name": "performance",
+      "status": "PASS",
+      "evidence": "Lab local (scripts/measure.mjs, mediana de 3): desktop LCP 140 ms (tarjeta del preloader), CLS 0,010, TBT 70 ms; móvil simulado CPU×4 + 1,6 Mbps LCP 1,33 s, CLS 0,018, TBT 482 ms. Lighthouse BLOCKED por permisos; dispositivos físicos NOT_RUN"
+    },
+    {
+      "name": "security-review",
+      "status": "PASS",
+      "evidence": "Revisión manual: sitio estático, formulario sin red ni almacenamiento ni datos en URL, validación con listas cerradas, sin terceros en runtime, npm audit 0"
+    }
+  ],
+  "limitations": [
+    "V01–V05 (video con cámara continua) siguen BLOCKED; el movimiento se resuelve con fotos, recortes y shaders.",
+    "Los cuatro estados de luz son estudios separados: el frente WebGL es una transición, no una interpolación horaria.",
+    "La profundidad del hero WebGL es aproximada (sin depth map), por eso la amplitud es mínima.",
+    "Lighthouse no se ejecutó (descarga denegada por permisos); métricas solo de laboratorio local.",
+    "Sin pruebas en dispositivos físicos ni lectores de pantalla reales.",
+    "El formulario es demostrativo: falta un canal de contacto confirmado para una versión real.",
+    "Audio sintetizado verificado solo por espectrograma y volumen; no se escuchó.",
+    "La maqueta 3D es un modelo de masas abstracto, no un render fotorrealista."
+  ],
+  "production_package": {
+    "agent": "Codex",
+    "artifacts": {
+      "product": "docs/PRODUCT.md",
+      "design": "docs/production/ART_DIRECTION.md",
+      "storyboard": "docs/production/STORYBOARD.md",
+      "media_qa": "docs/production/VISUAL_QA.md",
+      "manifest": "docs/production/ASSET_MANIFEST.json"
+    },
+    "decisions": {
+      "visual_pipeline": "A",
+      "visual_production": "ImageGen referenciado para campaña editorial, SVG originales para planta, WebP/JPEG para integración y animatic de cortes estáticos para producción.",
+      "art_direction": "La losa, el borde del agua y el horizonte organizan la composición de una sola residencia ficticia."
+    },
+    "checks": [
+      {
+        "name": "media-integrity",
+        "status": "PASS",
+        "evidence": "production/aether/prepare.py verificó 51 archivos web, 17 PNG y ambas relaciones de datos."
+      },
+      {
+        "name": "visual-quality-assets",
+        "status": "PASS",
+        "evidence": "docs/production/VISUAL_QA.md documenta continuidad editorial, recortes, corrección del agua y contraste de prueba."
+      },
+      {
+        "name": "animatic-decode",
+        "status": "PASS",
+        "evidence": "FFmpeg decodificó 625 frames. FFprobe confirma un stream H.264, 1280 × 720, 25 fps y 25 segundos."
+      },
+      {
+        "name": "security-review",
+        "status": "PASS",
+        "evidence": "D01 y D02 se inspeccionaron como SVG estáticos sin scripts, href o handlers, con JSON local y sin datos sensibles."
+      },
+      {
+        "name": "motion-review",
+        "status": "NOT_RUN",
+        "evidence": "La entrega no incluye una interfaz reproducible. Los fotogramas de Q01 solo verifican el montaje editorial."
+      },
+      {
+        "name": "performance",
+        "status": "NOT_RUN",
+        "evidence": "Pesos medidos en manifiesto. No hay una interfaz sobre la cual medir Web Vitals."
+      }
+    ],
+    "limitations": [
+      "V01–V05 pendientes de herramienta de generación de cámara continua o escena 3D reconstruida.",
+      "Los estados de luz deben cambiar por corte. La geometría generada tiene desplazamientos pequeños.",
+      "Navegación, accesibilidad y rendimiento de frontend pendientes de integración."
+    ]
+  }
+}

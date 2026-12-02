@@ -1,0 +1,118 @@
+[
+  {
+    "asset": "H01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "cropAlignment": [
+      0.57,
+      0.5
+    ],
+    "rect": [
+      72,
+      126,
+      475,
+      405
+    ],
+    "foregroundRgb": [
+      243,
+      235,
+      223
+    ],
+    "scrimRgb": [
+      23,
+      26,
+      24
+    ],
+    "scrimOpacity": 0.63,
+    "minimumContrastRatio": 4.57
+  },
+  {
+    "asset": "H02",
+    "viewport": [
+      390,
+      844
+    ],
+    "cropAlignment": [
+      0.54,
+      0.5
+    ],
+    "rect": [
+      31,
+      76,
+      355,
+      262
+    ],
+    "foregroundRgb": [
+      23,
+      26,
+      24
+    ],
+    "scrimRgb": [
+      23,
+      26,
+      24
+    ],
+    "scrimOpacity": 0,
+    "minimumContrastRatio": 5.32
+  },
+  {
+    "asset": "C01",
+    "viewport": [
+      1440,
+      480
+    ],
+    "cropAlignment": [
+      0.5,
+      0.5
+    ],
+    "rect": [
+      72,
+      82,
+      562,
+      331
+    ],
+    "foregroundRgb": [
+      243,
+      235,
+      223
+    ],
+    "scrimRgb": [
+      23,
+      26,
+      24
+    ],
+    "scrimOpacity": 0.3,
+    "minimumContrastRatio": 4.72
+  },
+  {
+    "asset": "C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "cropAlignment": [
+      0.54,
+      0.5
+    ],
+    "rect": [
+      31,
+      68,
+      355,
+      262
+    ],
+    "foregroundRgb": [
+      243,
+      235,
+      223
+    ],
+    "scrimRgb": [
+      23,
+      26,
+      24
+    ],
+    "scrimOpacity": 0,
+    "minimumContrastRatio": 9.09
+  }
+]

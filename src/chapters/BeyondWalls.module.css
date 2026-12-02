@@ -1,0 +1,255 @@
+.chapter {
+  position: relative;
+  padding-top: var(--space-section);
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+  row-gap: 1.75rem;
+  margin-bottom: clamp(56px, 7vw, 120px);
+}
+.intro > :first-child { grid-column: 1 / -1; }
+.title { grid-column: 1 / span 8; }
+.lead { grid-column: 9 / span 4; align-self: end; }
+
+/* --- Flow layout (default: no JS, compact, reduced motion) ----------- */
+.stageInner {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+}
+.rail { display: none; }
+.viewport { grid-column: 1 / -1; position: relative; }
+.shots {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: clamp(56px, 8vw, 120px);
+}
+.shotFigure:nth-child(2) { width: 86%; margin-left: auto; }
+.shotFigure:nth-child(3) { width: 78%; }
+.shotCaption {
+  display: grid;
+  grid-template-columns: minmax(10rem, 1fr) 2fr;
+  gap: 1rem;
+  padding-top: 1rem;
+}
+.shotTitle { font-family: var(--font-serif); font-size: var(--fs-h3); line-height: 1.05; }
+.shotText { color: var(--ink-2); max-width: 46ch; }
+.mullion { display: none; }
+
+/* --- Staged layout: desktop with motion (JS adds html.motion) --------- */
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  :global(html.motion) .stage {
+    height: 100vh;
+    height: 100svh;
+    display: flex;
+    align-items: center;
+  }
+  :global(html.motion) .stageInner {
+    align-items: center;
+    padding-top: var(--header-h);
+  }
+  :global(html.motion) .rail {
+    display: block;
+    grid-column: 1 / span 4;
+    padding-right: 1.5rem;
+  }
+  :global(html.motion) .viewport { grid-column: 5 / -1; }
+  :global(html.motion) .shots {
+    grid-column: 5 / -1;
+    position: relative;
+    display: block;
+    aspect-ratio: 3 / 2;
+    max-height: calc(100svh - var(--header-h) - 96px);
+    width: 100%;
+    margin-left: auto;
+    overflow: hidden;
+  }
+  :global(html.motion) .shotFigure {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    margin: 0;
+  }
+  :global(html.motion) .shot {
+    aspect-ratio: auto !important;
+    height: 100%;
+    will-change: clip-path;
+  }
+  :global(html.motion) .shotFigure:not(:first-child) .shot { clip-path: inset(0% 0% 0% 100%); }
+  :global(html.motion) .shotCaption {
+    position: absolute !important;
+    width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  :global(html.motion) .mullion {
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 10;
+    width: 10px;
+    margin-left: -5px;
+    background: linear-gradient(to right, #2a221a, #8c7053 45%, #b39572 55%, #2a221a);
+    box-shadow: 0 0 24px rgb(0 0 0 / 0.45);
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+.railCount {
+  color: var(--ink-2);
+  margin-bottom: 2rem;
+}
+.railNum { color: var(--champagne); }
+
+.sceneList li {
+  border-top: 1px solid rgb(243 235 223 / 0.14);
+}
+.sceneList li:last-child { border-bottom: 1px solid rgb(243 235 223 / 0.14); }
+.sceneButton {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 56px;
+  padding: 0.6rem 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  color: rgb(243 235 223 / 0.62);
+  transition: color var(--dur-mid) ease;
+}
+.sceneButton::before {
+  content: '';
+  width: 0;
+  height: 1px;
+  margin-right: 0;
+  background: var(--champagne);
+  transition: width var(--dur-mid) var(--ease-out), margin-right var(--dur-mid) var(--ease-out);
+}
+.sceneButton:hover { color: var(--ivory); }
+.sceneButton[aria-current] { color: var(--ivory); }
+.sceneButton[aria-current]::before { width: 2rem; margin-right: 1rem; }
+.sceneTitle {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 2.4vw, 2.5rem);
+  line-height: 1.1;
+}
+.sceneText {
+  display: none;
+  padding: 0 0 1.25rem 3rem;
+  color: var(--ink-2);
+  font-size: var(--fs-small);
+  max-width: 34ch;
+}
+.sceneButton[aria-current] + .sceneText { display: block; animation: text-in 600ms var(--ease-out); }
+@keyframes text-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* --- Bridge ---------------------------------------------------------- */
+.bridge {
+  padding-block: var(--space-section);
+}
+.bridgeInner {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+  align-items: center;
+}
+.quote {
+  grid-column: 1 / span 4;
+  margin: 0;
+}
+.quote p {
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 3.1vw, 3.1rem);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.bridgeFigure {
+  grid-column: 6 / -1;
+  margin-right: calc(var(--margin) * -1);
+}
+.bridgeFigure figcaption { padding-top: 0.85rem; color: var(--ink-2); }
+.bridgeFrame { aspect-ratio: 16 / 10; }
+
+@media (max-width: 1023px) {
+  .title { grid-column: 1 / -1; }
+  .lead { grid-column: 1 / span 9; }
+  .quote { grid-column: 1 / -1; margin-bottom: 2.5rem; }
+  .bridgeFigure { grid-column: 1 / -1; margin-right: 0; }
+}
+@media (max-width: 767px) {
+  .lead { grid-column: 1 / -1; }
+  .shotFigure:nth-child(2), .shotFigure:nth-child(3) { width: 100%; }
+  .shotCaption { grid-template-columns: 1fr; gap: 0.4rem; }
+  .bridgeFigure { margin-inline: calc(var(--margin) * -1); }
+  .bridgeFigure figcaption { padding-inline: var(--margin); }
+}
+
+/* --- Carousel (Embla): compact screens and reduced motion -------------- */
+.viewport[data-carousel] { overflow: hidden; touch-action: pan-y pinch-zoom; }
+.viewport[data-carousel] .shots { display: flex; gap: 16px; }
+.viewport[data-carousel] .shotFigure { flex: 0 0 86%; min-width: 0; width: auto !important; margin: 0 !important; }
+.viewport[data-carousel] .shot { aspect-ratio: 4 / 3 !important; }
+.viewport[data-carousel] .shotCaption { grid-template-columns: 1fr; gap: 0.35rem; }
+@media (min-width: 768px) { .viewport[data-carousel] .shotFigure { flex-basis: 72%; } }
+.carouselControls {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+.carouselCount { color: var(--ink-2); min-width: 4.5rem; }
+.dots { display: flex; gap: 0.25rem; flex: 1; }
+.dots button {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: none;
+}
+.dots button::after {
+  content: '';
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  top: 50%;
+  height: 2px;
+  background: rgb(243 235 223 / 0.3);
+  transition: background-color var(--dur-fast) ease;
+}
+.dots button[aria-current]::after { background: var(--champagne); }
+.arrows { display: flex; gap: 0.5rem; }
+.arrows button {
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgb(243 235 223 / 0.35);
+  border-radius: 50%;
+  background: none;
+  color: var(--ivory);
+  font-size: 1.1rem;
+}
+.arrows button:disabled { opacity: 0.35; }
+
+/* Walnut slats for the cut into the west suite (staged desktop only). */
+.slats { display: none; }
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  :global(html.motion) .slats {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    pointer-events: none;
+  }
+  :global(html.motion) .slats > span {
+    flex: 1;
+    background: linear-gradient(90deg, #2a1f17 0%, #4a3526 45%, #3a2a1e 70%, #22190f 100%);
+    box-shadow: inset -1px 0 0 rgb(0 0 0 / 0.35);
+    transform-origin: 0 50%;
+  }
+}

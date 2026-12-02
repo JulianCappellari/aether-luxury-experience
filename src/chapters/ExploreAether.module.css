@@ -1,0 +1,192 @@
+.chapter { padding-block: var(--space-section); }
+
+.intro {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+  row-gap: 1.75rem;
+  margin-bottom: clamp(48px, 6vw, 96px);
+}
+.intro > :first-child { grid-column: 1 / -1; }
+.title { grid-column: 1 / span 7; }
+.lead { grid-column: 9 / span 4; align-self: end; }
+
+.layout {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+  align-items: start;
+}
+.planCol { grid-column: 1 / span 7; }
+.detail {
+  grid-column: 9 / -1;
+  position: sticky;
+  top: calc(var(--header-h) + 24px);
+}
+
+/* --- Zone list ------------------------------------------------------- */
+.zoneList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+.zoneButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 44px;
+  padding: 0.45rem 0.9rem 0.45rem 0.5rem;
+  border: 1px solid rgb(243 235 223 / 0.22);
+  background: transparent;
+  color: rgb(243 235 223 / 0.82);
+  font-size: 0.9375rem;
+  transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease, color var(--dur-fast) ease;
+}
+.zoneButton:hover { border-color: rgb(243 235 223 / 0.6); color: var(--ivory); }
+.zoneButton[aria-pressed='true'] { border-color: var(--champagne); background: var(--champagne); color: var(--obsidian); }
+.zoneIndex {
+  display: inline-grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+.zoneArea { opacity: 0.8; font-variant-numeric: tabular-nums; }
+
+/* --- Plan sheet ------------------------------------------------------ */
+.sheet {
+  position: relative;
+  aspect-ratio: 900 / 640;
+  background: #171a18;
+  border: 1px solid rgb(208 181 138 / 0.28);
+  will-change: clip-path, transform;
+}
+.plan { width: 100%; height: 100%; }
+.markers { position: absolute; inset: 0; }
+
+.marker {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  transform: translate(-22px, -50%);
+  color: var(--ivory);
+}
+.dot {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.dot::before {
+  content: '';
+  position: absolute;
+  inset: 9px;
+  border-radius: 50%;
+  background: var(--obsidian);
+  box-shadow: 0 0 0 1px var(--champagne);
+  transition: transform var(--dur-mid) var(--ease-out), background-color var(--dur-fast) ease;
+  z-index: -1;
+}
+.dot { color: var(--ivory); z-index: 0; }
+.dot::after {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  border: 1px solid var(--champagne);
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity var(--dur-mid) ease, transform var(--dur-mid) var(--ease-out);
+}
+.marker:hover .dot::before { transform: scale(1.1); }
+.marker[aria-pressed='true'] .dot::before { background: var(--champagne); box-shadow: 0 0 0 1px var(--champagne); }
+.marker[aria-pressed='true'] .dot { color: var(--obsidian); }
+.marker[aria-pressed='true'] .dot::after { opacity: 1; transform: none; }
+.marker:focus-visible { outline: none; }
+.marker:focus-visible .dot::after { opacity: 1; transform: none; border: 2px solid var(--ivory); }
+
+.markerLabel {
+  padding: 0.3rem 0.6rem;
+  background: rgb(23 26 24 / 0.88);
+  border: 1px solid rgb(208 181 138 / 0.4);
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  color: var(--ivory);
+  margin-left: -6px;
+}
+.marker[aria-pressed='true'] .markerLabel { background: var(--champagne); color: var(--obsidian); border-color: var(--champagne); }
+
+.planNote { margin-top: 0.85rem; }
+
+/* --- Detail ---------------------------------------------------------- */
+.detailFrame {
+  aspect-ratio: 3 / 2;
+  margin-bottom: 1.5rem;
+}
+.detailFrame img { animation: settle 1.4s var(--ease-out) both; }
+@keyframes settle { from { transform: scale(1.08); } to { transform: none; } }
+
+.detailMeta {
+  display: flex;
+  justify-content: space-between;
+  color: var(--champagne);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--rule);
+}
+.detailTitle {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(2.25rem, 3.4vw, 3.5rem);
+  line-height: 1;
+  margin-bottom: 0.9rem;
+}
+.detailSummary { font-size: var(--fs-lead); line-height: 1.4; margin-bottom: 0.75rem; }
+.detailText { color: var(--ink-2); max-width: 42ch; }
+
+@media (max-width: 1023px) {
+  .title { grid-column: 1 / -1; }
+  .lead { grid-column: 1 / span 9; }
+  .planCol { grid-column: 1 / -1; margin-bottom: 3rem; }
+  .detail { grid-column: 1 / -1; position: static; }
+}
+
+/* Narrow: numbered markers only; names come from the list above. */
+@media (max-width: 767px) {
+  .lead { grid-column: 1 / -1; }
+  .planLabel { display: none; }
+  .markerLabel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .sheet { margin-inline: calc(var(--margin) * -0.5); }
+  .zoneList { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.25rem; margin-inline: calc(var(--margin) * -1); padding-inline: var(--margin); scrollbar-width: none; }
+  .zoneList li { scroll-snap-align: start; flex: none; }
+  .dot { width: 40px; height: 40px; }
+  .marker { min-width: 40px; min-height: 40px; transform: translate(-20px, -50%); }
+}
+
+/* --- Establishing aerial (N02) --------------------------------------- */
+.aerialFigure { margin-bottom: clamp(64px, 8vw, 128px); }
+.aerial { aspect-ratio: 16 / 9; }
+.aerialCaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.9rem;
+  color: var(--ink-2);
+}
+@media (max-width: 767px) { .aerialCaption { flex-direction: column; gap: 0.25rem; } }

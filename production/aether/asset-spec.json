@@ -1,0 +1,809 @@
+[
+  {
+    "id": "H01",
+    "title": "The Arrival · Golden Shore",
+    "chapter": [
+      "01",
+      "04"
+    ],
+    "priority": "P0",
+    "stem": "hero/arrival",
+    "source": "H01",
+    "widths": [
+      1280,
+      960
+    ],
+    "jpegs": [
+      1280
+    ],
+    "focal": [
+      0.68,
+      0.5
+    ],
+    "copy": [
+      0.05,
+      0.14,
+      0.28,
+      0.31
+    ],
+    "behavior": "Hero horizontal y estado dorado L02. Reservar una zona de texto hacia la izquierda. Comprobar degradado o tinta según el brillo y el recorte.",
+    "mobile": "H02",
+    "poster": "P01",
+    "fallback": "P01 o JPEG de H01",
+    "alt": "Residencia de caliza y vidrio sobre una costa rocosa, con el lago y las montañas al fondo."
+  },
+  {
+    "id": "H02",
+    "title": "The Arrival · Portrait",
+    "chapter": [
+      "01"
+    ],
+    "priority": "P0",
+    "stem": "mobile/arrival",
+    "source": "H02",
+    "widths": [
+      780,
+      540
+    ],
+    "jpegs": [
+      780
+    ],
+    "focal": [
+      0.59,
+      0.55
+    ],
+    "copy": [
+      0.08,
+      0.09,
+      0.83,
+      0.22
+    ],
+    "behavior": "Composición vertical propia. Texto oscuro sobre cielo alto o panel de contraste comprobado.",
+    "deps": [
+      "H01"
+    ],
+    "poster": "H02",
+    "fallback": "JPEG de H02",
+    "alt": "El pabellón de vidrio recorre la ladera sobre una piscina frente al lago."
+  },
+  {
+    "id": "P01",
+    "title": "Poster de llegada",
+    "chapter": [
+      "01"
+    ],
+    "priority": "P0",
+    "stem": "hero/arrival-poster",
+    "source": "H01",
+    "widths": [
+      960
+    ],
+    "native": false,
+    "focal": [
+      0.68,
+      0.5
+    ],
+    "copy": [
+      0.05,
+      0.14,
+      0.28,
+      0.31
+    ],
+    "behavior": "Vista ligera de la apertura y poster previsto para V01. Comparte encuadre con H01.",
+    "deps": [
+      "H01"
+    ],
+    "mobile": "H02",
+    "fallback": "JPEG de H01",
+    "alt": "Residencia a orillas del lago al final de la tarde."
+  },
+  {
+    "id": "A01",
+    "title": "The South Façade",
+    "chapter": [
+      "02",
+      "06"
+    ],
+    "priority": "P1",
+    "stem": "architecture/south-facade",
+    "source": "A01",
+    "widths": [
+      960
+    ],
+    "focal": [
+      0.51,
+      0.53
+    ],
+    "behavior": "Mantener ambos extremos del edificio. Usar texto fuera de imagen.",
+    "deps": [
+      "H01"
+    ],
+    "fallback": "D02",
+    "alt": "Fachada de un nivel con suite de nogal, pabellón de vidrio, muro de caliza y piscina."
+  },
+  {
+    "id": "A02",
+    "title": "Terrace Threshold",
+    "chapter": [
+      "02",
+      "03",
+      "06"
+    ],
+    "priority": "P1",
+    "stem": "architecture/terrace-threshold",
+    "source": "A02",
+    "widths": [
+      960
+    ],
+    "focal": [
+      0.58,
+      0.59
+    ],
+    "behavior": "Diagonal del alero y línea de piscina para emparejar con el living. No usar como empalme de cámara continuo.",
+    "deps": [
+      "H01"
+    ],
+    "fallback": "A01 o T04",
+    "alt": "Terraza de piedra entre ventanales de bronce y una piscina paralela al lago."
+  },
+  {
+    "id": "A03",
+    "title": "The Shoreline",
+    "chapter": [
+      "02",
+      "06"
+    ],
+    "priority": "P4",
+    "stem": "architecture/shoreline-overview",
+    "source": "A03",
+    "widths": [
+      960
+    ],
+    "focal": [
+      0.6,
+      0.55
+    ],
+    "behavior": "Vista elevada de contexto. No usar proporciones del render para cotejar cotas de planta.",
+    "deps": [
+      "A01",
+      "H01"
+    ],
+    "fallback": "A01",
+    "alt": "Vista elevada de la casa, la piscina y los repliegues de la costa del lago."
+  },
+  {
+    "id": "I01",
+    "title": "The Living Room",
+    "chapter": [
+      "03",
+      "06"
+    ],
+    "priority": "P1",
+    "stem": "interiors/living",
+    "source": "I01",
+    "widths": [
+      960
+    ],
+    "focal": [
+      0.57,
+      0.59
+    ],
+    "behavior": "Panorama interior. Mantener sofá, mesa y horizonte en un mismo encuadre.",
+    "deps": [
+      "H01"
+    ],
+    "fallback": "T01",
+    "alt": "Sofá de lino y mesa baja de piedra oscura frente al lago enmarcado por ventanales."
+  },
+  {
+    "id": "I02",
+    "title": "The Kitchen",
+    "chapter": [
+      "03",
+      "06"
+    ],
+    "priority": "P1",
+    "stem": "interiors/kitchen",
+    "source": "I02",
+    "widths": [
+      960
+    ],
+    "focal": [
+      0.58,
+      0.62
+    ],
+    "behavior": "Plano medio con isla y vista. Tratar como fotografía editorial independiente del living.",
+    "deps": [
+      "I01",
+      "H01"
+    ],
+    "fallback": "T02",
+    "alt": "Isla de nogal y piedra con una mesa de comedor junto a la cristalera."
+  },
+  {
+    "id": "I03",
+    "title": "The West Suite",
+    "chapter": [
+      "03",
+      "06"
+    ],
+    "priority": "P1",
+    "stem": "interiors/west-suite",
+    "source": "I03",
+    "widths": [
+      960
+    ],
+    "focal": [
+      0.54,
+      0.63
+    ],
+    "behavior": "Conservar la relación entre ventana única y cama. En móvil sirve el formato nativo.",
+    "deps": [
+      "H01",
+      "A01"
+    ],
+    "fallback": "T03",
+    "alt": "Cama baja de lino junto a una sola ventana profunda con vista al lago."
+  },
+  {
+    "id": "L01",
+    "title": "Morning",
+    "chapter": [
+      "04"
+    ],
+    "priority": "P2",
+    "stem": "lighting/morning",
+    "source": "L01",
+    "widths": [
+      960
+    ],
+    "focal": [
+      0.66,
+      0.53
+    ],
+    "behavior": "Relighting editorial. Activar con un corte; mantener el ratio nativo en todos los estados.",
+    "deps": [
+      "H01"
+    ],
+    "fallback": "H01",
+    "alt": "Primera luz fría sobre el lago y luz rasante desde el este sobre la casa."
+  },
+  {
+    "id": "L02",
+    "title": "Golden Hour",
+    "chapter": [
+      "04"
+    ],
+    "priority": "P2",
+    "alias": "H01",
+    "focal": [
+      0.66,
+      0.53
+    ],
+    "behavior": "Estado por defecto. Usa exactamente el archivo H01.",
+    "deps": [
+      "H01"
+    ],
+    "fallback": "P01",
+    "alt": "Sol bajo de tarde sobre caliza, nogal y agua."
+  },
+  {
+    "id": "L03",
+    "title": "Blue Hour",
+    "chapter": [
+      "01",
+      "04"
+    ],
+    "priority": "P2",
+    "stem": "lighting/blue-hour",
+    "source": "L03",
+    "widths": [
+      960
+    ],
+    "focal": [
+      0.66,
+      0.53
+    ],
+    "behavior": "Relighting editorial. Variante estática opcional de apertura en escritorio.",
+    "deps": [
+      "H01"
+    ],
+    "fallback": "H01",
+    "alt": "La luz cálida del interior se refleja en la piscina bajo un cielo de hora azul."
+  },
+  {
+    "id": "L04",
+    "title": "Night",
+    "chapter": [
+      "04"
+    ],
+    "priority": "P2",
+    "stem": "lighting/night",
+    "source": "L04",
+    "widths": [
+      960
+    ],
+    "focal": [
+      0.66,
+      0.53
+    ],
+    "behavior": "Relighting editorial nocturno. Usar corte directo y subtítulo externo al área iluminada.",
+    "deps": [
+      "H01"
+    ],
+    "fallback": "L03",
+    "alt": "Los interiores iluminados dibujan el pabellón frente al lago oscuro."
+  },
+  {
+    "id": "M01",
+    "title": "Stone and Patinated Bronze",
+    "chapter": [
+      "05"
+    ],
+    "priority": "P3",
+    "stem": "materials/limestone-bronze",
+    "source": "M01",
+    "widths": [
+      720
+    ],
+    "focal": [
+      0.49,
+      0.55
+    ],
+    "behavior": "Detalle de umbral. Mantener junta vertical completa.",
+    "deps": [
+      "A01",
+      "A02"
+    ],
+    "fallback": "A02",
+    "alt": "Junta entre un montante de bronce oscuro y un umbral de caliza porosa."
+  },
+  {
+    "id": "M02",
+    "title": "Smoked Walnut",
+    "chapter": [
+      "05"
+    ],
+    "priority": "P3",
+    "stem": "materials/smoked-walnut",
+    "source": "M02",
+    "widths": [
+      720
+    ],
+    "focal": [
+      0.59,
+      0.49
+    ],
+    "behavior": "Macro editorial para alternar con piedra. Su relieve no se usa como textura repetible.",
+    "deps": [
+      "H01"
+    ],
+    "fallback": "I03",
+    "alt": "Veta vertical y sombra entre listones de nogal ahumado."
+  },
+  {
+    "id": "M03",
+    "title": "The Infinity Edge",
+    "chapter": [
+      "05"
+    ],
+    "priority": "P3",
+    "stem": "materials/infinity-edge",
+    "source": "M03R",
+    "widths": [
+      720
+    ],
+    "focal": [
+      0.62,
+      0.62
+    ],
+    "behavior": "Macro definitivo del rebose, con reflejos abstractos y sin vista directa de fachada.",
+    "deps": [
+      "H01",
+      "A02",
+      "M03-D"
+    ],
+    "fallback": "A02",
+    "alt": "Ondas oscuras atraviesan un borde fino de caliza con reflejos ámbar."
+  },
+  {
+    "id": "M03-D",
+    "title": "The Infinity Edge · Primera prueba",
+    "chapter": [
+      "05"
+    ],
+    "priority": "P3",
+    "source": "M03",
+    "status": "DRAFT",
+    "behavior": "Original de prueba. El límite entre fachada y agua se confunde. Se conserva para trazabilidad.",
+    "deps": [
+      "H01",
+      "A02"
+    ],
+    "fallback": "M03"
+  },
+  {
+    "id": "D01",
+    "title": "Residence Plan",
+    "chapter": [
+      "06"
+    ],
+    "priority": "P3",
+    "static": [
+      "diagrams/residence-plan.svg",
+      "diagrams/residence-plan.webp"
+    ],
+    "focal": [
+      0.5,
+      0.54
+    ],
+    "behavior": "Ilustración sin hotspots incrustados. Usar contain y coordenadas de D03.",
+    "fallback": "WebP de D01 y lista de ambientes",
+    "alt": "Planta de la residencia con acceso al norte y terraza y piscina al sur."
+  },
+  {
+    "id": "D02",
+    "title": "South Elevation",
+    "chapter": [
+      "02",
+      "06"
+    ],
+    "priority": "P3",
+    "static": [
+      "diagrams/south-elevation.svg",
+      "diagrams/south-elevation.webp"
+    ],
+    "behavior": "Elevación ilustrativa con tres tramos y la losa continua.",
+    "deps": [
+      "D01",
+      "A01"
+    ],
+    "fallback": "WebP de D02 o A01",
+    "alt": "Elevación esquemática de oeste a este con nogal, vidrio y caliza."
+  },
+  {
+    "id": "D03",
+    "title": "Hotspots",
+    "chapter": [
+      "06"
+    ],
+    "priority": "P3",
+    "static": [
+      "diagrams/hotspots.json"
+    ],
+    "behavior": "Cinco anclas en el viewBox de D01 con nombre, detalle y miniatura. Usar botones HTML equivalentes.",
+    "deps": [
+      "D01",
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05"
+    ],
+    "fallback": "Lista HTML ordenada de ambientes"
+  },
+  {
+    "id": "S01",
+    "title": "Light Study · Selector",
+    "chapter": [
+      "04"
+    ],
+    "priority": "P2",
+    "static": [
+      "sequences/light-study.json"
+    ],
+    "behavior": "Secuencia de cuatro estados estáticos. Corte a demanda, sin autoplay ni interpolación.",
+    "deps": [
+      "L01",
+      "L02",
+      "L03",
+      "L04"
+    ],
+    "fallback": "H01"
+  },
+  {
+    "id": "C01",
+    "title": "The Private Viewing",
+    "chapter": [
+      "07"
+    ],
+    "priority": "P2",
+    "stem": "closing/private-viewing",
+    "source": "C01",
+    "widths": [
+      1440,
+      960
+    ],
+    "focal": [
+      0.7,
+      0.58
+    ],
+    "copy": [
+      0.05,
+      0.17,
+      0.34,
+      0.52
+    ],
+    "behavior": "Cierre panorámico nativo 3:1. Respetar el ancho o mover el CTA a un panel. Evitar cover 16:9.",
+    "deps": [
+      "H01",
+      "A01"
+    ],
+    "mobile": "C02",
+    "poster": "C01",
+    "fallback": "L03 con texto fuera",
+    "alt": "El interior iluminado se refleja en el agua a la derecha de un lago en penumbra."
+  },
+  {
+    "id": "C02",
+    "title": "The Private Viewing · Portrait",
+    "chapter": [
+      "07"
+    ],
+    "priority": "P2",
+    "stem": "mobile/private-viewing",
+    "source": "C02",
+    "widths": [
+      780,
+      540
+    ],
+    "focal": [
+      0.57,
+      0.58
+    ],
+    "copy": [
+      0.08,
+      0.08,
+      0.83,
+      0.23
+    ],
+    "behavior": "Composición vertical de cierre. Dejar el primer tercio para titular breve y CTA con fondo sólido.",
+    "deps": [
+      "C01",
+      "H01"
+    ],
+    "poster": "C02",
+    "fallback": "C01 con texto en panel",
+    "alt": "Terraza y pabellón en hora azul con el brillo cálido del interior sobre la piscina."
+  },
+  {
+    "id": "G01",
+    "title": "Arrival · Low-resolution Preview",
+    "chapter": [
+      "01"
+    ],
+    "priority": "P4",
+    "stem": "hero/arrival-preview",
+    "source": "H01",
+    "widths": [
+      48
+    ],
+    "native": false,
+    "status": "PLACEHOLDER",
+    "behavior": "Previsualización opcional muy pequeña. Mantener color de fondo estable y reemplazar en cuanto cargue el hero.",
+    "deps": [
+      "H01"
+    ],
+    "fallback": "#171A18"
+  },
+  {
+    "id": "T01",
+    "title": "Miniatura · Living",
+    "chapter": [
+      "06"
+    ],
+    "priority": "P3",
+    "stem": "diagrams/thumbs/living",
+    "source": "I01",
+    "widths": [
+      360
+    ],
+    "native": false,
+    "crop": [
+      3,
+      2
+    ],
+    "centering": [
+      0.53,
+      0.67
+    ],
+    "behavior": "Miniatura de exploración 3:2 con recorte deliberado. Mostrar la foto asociada al abrir el detalle.",
+    "deps": [
+      "I01"
+    ],
+    "fallback": "Etiqueta de ambiente o I01"
+  },
+  {
+    "id": "T02",
+    "title": "Miniatura · Kitchen",
+    "chapter": [
+      "06"
+    ],
+    "priority": "P3",
+    "stem": "diagrams/thumbs/kitchen",
+    "source": "I02",
+    "widths": [
+      360
+    ],
+    "native": false,
+    "crop": [
+      3,
+      2
+    ],
+    "centering": [
+      0.54,
+      0.58
+    ],
+    "behavior": "Miniatura de exploración 3:2 con recorte deliberado. Mostrar la foto asociada al abrir el detalle.",
+    "deps": [
+      "I02"
+    ],
+    "fallback": "Etiqueta de ambiente o I02"
+  },
+  {
+    "id": "T03",
+    "title": "Miniatura · Suite",
+    "chapter": [
+      "06"
+    ],
+    "priority": "P3",
+    "stem": "diagrams/thumbs/suite",
+    "source": "I03",
+    "widths": [
+      360
+    ],
+    "native": false,
+    "crop": [
+      3,
+      2
+    ],
+    "centering": [
+      0.57,
+      0.64
+    ],
+    "behavior": "Miniatura de exploración 3:2 con recorte deliberado. Mostrar la foto asociada al abrir el detalle.",
+    "deps": [
+      "I03"
+    ],
+    "fallback": "Etiqueta de ambiente o I03"
+  },
+  {
+    "id": "T04",
+    "title": "Miniatura · Terrace",
+    "chapter": [
+      "06"
+    ],
+    "priority": "P3",
+    "stem": "diagrams/thumbs/terrace",
+    "source": "A02",
+    "widths": [
+      360
+    ],
+    "native": false,
+    "crop": [
+      3,
+      2
+    ],
+    "centering": [
+      0.61,
+      0.63
+    ],
+    "behavior": "Miniatura de exploración 3:2 con recorte deliberado. Mostrar la foto asociada al abrir el detalle.",
+    "deps": [
+      "A02"
+    ],
+    "fallback": "Etiqueta de ambiente o A02"
+  },
+  {
+    "id": "T05",
+    "title": "Miniatura · Infinity Pool",
+    "chapter": [
+      "06"
+    ],
+    "priority": "P3",
+    "stem": "diagrams/thumbs/pool",
+    "source": "A01",
+    "widths": [
+      360
+    ],
+    "native": false,
+    "crop": [
+      3,
+      2
+    ],
+    "centering": [
+      0.61,
+      0.7
+    ],
+    "behavior": "Miniatura de exploración 3:2 con recorte deliberado. Mostrar la foto asociada al abrir el detalle.",
+    "deps": [
+      "A01"
+    ],
+    "fallback": "Etiqueta de ambiente o A01"
+  },
+  {
+    "id": "V01",
+    "title": "Approach",
+    "chapter": [
+      "01"
+    ],
+    "priority": "P0",
+    "status": "BLOCKED",
+    "type": "video",
+    "behavior": "Toma continua prevista. Requiere reconstrucción de escena o generador con control verificado de geometría y cámara.",
+    "fallback": "H01",
+    "mobile": "H02",
+    "poster": "P01",
+    "deps": [
+      "H01"
+    ]
+  },
+  {
+    "id": "V02",
+    "title": "Exterior Tracking",
+    "chapter": [
+      "02"
+    ],
+    "priority": "P2",
+    "status": "BLOCKED",
+    "type": "video",
+    "behavior": "Toma continua prevista. Requiere reconstrucción de escena o generador con control verificado de geometría y cámara.",
+    "fallback": "A02",
+    "mobile": null,
+    "poster": "A02",
+    "deps": [
+      "A02"
+    ]
+  },
+  {
+    "id": "V03",
+    "title": "Crossing the Threshold",
+    "chapter": [
+      "03"
+    ],
+    "priority": "P2",
+    "status": "BLOCKED",
+    "type": "video",
+    "behavior": "Toma continua prevista. Requiere reconstrucción de escena o generador con control verificado de geometría y cámara.",
+    "fallback": "I01",
+    "mobile": null,
+    "poster": "I01",
+    "deps": [
+      "I01"
+    ]
+  },
+  {
+    "id": "V04",
+    "title": "Time Lapse",
+    "chapter": [
+      "04"
+    ],
+    "priority": "P2",
+    "status": "BLOCKED",
+    "type": "video",
+    "behavior": "Toma continua prevista. Requiere reconstrucción de escena o generador con control verificado de geometría y cámara.",
+    "fallback": "S01",
+    "mobile": null,
+    "poster": "H01",
+    "deps": [
+      "S01"
+    ]
+  },
+  {
+    "id": "V05",
+    "title": "Closing Shot",
+    "chapter": [
+      "07"
+    ],
+    "priority": "P2",
+    "status": "BLOCKED",
+    "type": "video",
+    "behavior": "Toma continua prevista. Requiere reconstrucción de escena o generador con control verificado de geometría y cámara.",
+    "fallback": "C01",
+    "mobile": "C02",
+    "poster": "C01",
+    "deps": [
+      "C01"
+    ]
+  }
+]

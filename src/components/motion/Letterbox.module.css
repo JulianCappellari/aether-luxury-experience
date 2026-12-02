@@ -1,0 +1,5 @@
+.layer { position: fixed; inset: 0; z-index: var(--z-letterbox); pointer-events: none; }
+.bar { position: absolute; left: 0; right: 0; height: 4.5vh; background: #060706; transform: scaleY(0); }
+.top { top: 0; transform-origin: 50% 0; }
+.bottom { bottom: 0; transform-origin: 50% 100%; }
+@media (max-width: 1023.98px), (prefers-reduced-motion: reduce) { .layer { display: none; } }

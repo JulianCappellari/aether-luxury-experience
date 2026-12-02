@@ -1,0 +1,368 @@
+/* ==========================================================================
+   AETHER — design tokens and global primitives
+   Palette from docs/production/ART_DIRECTION.md; see docs/DESIGN.md.
+   ========================================================================== */
+
+:root {
+  /* Palette */
+  --obsidian: #171a18;
+  --obsidian-2: #1f2320;
+  --walnut-night: #1c1915;
+  --ivory: #f3ebdf;
+  --paper: #efe6d8;
+  --limestone: #cec0aa;
+  --champagne: #d0b58a;
+  --bronze: #8c7053;
+  --bronze-ink: #6e5640;
+  --pine: #455148;
+  --lake: #667574;
+
+  /* Type */
+  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Instrument Sans Variable', 'Instrument Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-wordmark: clamp(4.5rem, 15.5vw, 13.5rem);
+  --fs-display: clamp(2.9rem, 6.4vw, 6.5rem);
+  --fs-h3: clamp(1.75rem, 2.6vw, 2.6rem);
+  --fs-lead: clamp(1.1875rem, 1.45vw, 1.5rem);
+  --fs-body: 1.0625rem;
+  --fs-small: 0.9375rem;
+  --fs-label: 0.8125rem;
+  --tracking-label: 0.16em;
+
+  /* Space & layout */
+  --margin: clamp(20px, 4.2vw, 72px);
+  --gutter: clamp(16px, 2vw, 32px);
+  --space-section: clamp(104px, 14vw, 232px);
+  --header-h: 64px;
+  --max: 1680px;
+
+  /* Motion tokens (CSS-side; GSAP uses matching named eases) */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --z-lens: 5;
+  --z-thread: 6;
+  --z-letterbox: 40;
+  --z-hud: 45;
+  --dur-slow: 900ms;
+  --ease-camera: cubic-bezier(0.33, 0, 0.12, 1);
+  --hour-accent: var(--champagne);
+  --dur-fast: 180ms;
+  --dur-mid: 480ms;
+
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-padding-top: var(--header-h);
+  background: var(--obsidian);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  margin: 0;
+  background: var(--obsidian);
+  color: var(--ivory);
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+img, svg, picture { display: block; max-width: 100%; }
+img { height: auto; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+h1, h2, h3, h4, p, figure, dl, dd, ol, ul { margin: 0; }
+ol, ul { padding: 0; list-style: none; }
+
+::selection { background: var(--champagne); color: var(--obsidian); }
+
+/* --- Themes ---------------------------------------------------------- */
+.theme-dark { --bg: var(--obsidian); --ink: var(--ivory); --ink-2: rgb(243 235 223 / 0.74); --rule: rgb(208 181 138 / 0.42); --accent: var(--champagne); --focus: var(--champagne); background: var(--bg); color: var(--ink); }
+.theme-walnut { --bg: var(--walnut-night); --ink: var(--ivory); --ink-2: rgb(243 235 223 / 0.74); --rule: rgb(208 181 138 / 0.38); --accent: var(--champagne); --focus: var(--champagne); background: var(--bg); color: var(--ink); }
+.theme-paper { --bg: var(--paper); --ink: var(--obsidian); --ink-2: rgb(23 26 24 / 0.76); --rule: rgb(110 86 64 / 0.45); --accent: var(--bronze-ink); --focus: var(--obsidian); background: var(--bg); color: var(--ink); color-scheme: light; }
+
+/* --- Focus ----------------------------------------------------------- */
+:focus-visible {
+  outline: 2px solid var(--focus, var(--champagne));
+  outline-offset: 3px;
+}
+
+/* --- Utilities ------------------------------------------------------- */
+.sr-only {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%);
+  white-space: nowrap; border: 0;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--max);
+  margin-inline: auto;
+  padding-inline: var(--margin);
+}
+
+.label {
+  font-family: var(--font-sans);
+  font-size: var(--fs-label);
+  font-weight: 500;
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+}
+
+.chapter-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9em;
+  color: var(--accent);
+}
+.chapter-mark::before {
+  content: '';
+  width: 2.75rem;
+  height: 1px;
+  background: currentColor;
+}
+
+.display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--fs-display);
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.display em { font-style: italic; }
+
+.lead {
+  font-size: var(--fs-lead);
+  line-height: 1.5;
+  color: var(--ink-2);
+  max-width: 34ch;
+  text-wrap: pretty;
+}
+
+.body-copy { color: var(--ink-2); max-width: 46ch; text-wrap: pretty; }
+
+.fine-print { font-size: var(--fs-small); color: var(--ink-2); line-height: 1.55; }
+
+/* --- Buttons --------------------------------------------------------- */
+.btn {
+  --btn-bg: transparent;
+  --btn-ink: var(--ink);
+  --btn-line: var(--ink);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75em;
+  min-height: 48px;
+  padding: 0.85em 1.5em;
+  border: 1px solid var(--btn-line);
+  border-radius: 0;
+  background: var(--btn-bg);
+  color: var(--btn-ink);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  transition: background-color var(--dur-fast) ease, color var(--dur-fast) ease, border-color var(--dur-fast) ease;
+}
+.btn--solid { --btn-bg: var(--ivory); --btn-ink: var(--obsidian); --btn-line: var(--ivory); }
+.btn--solid:hover { --btn-bg: var(--champagne); --btn-line: var(--champagne); }
+.btn--ink { --btn-bg: var(--obsidian); --btn-ink: var(--ivory); --btn-line: var(--obsidian); }
+.btn--ink:hover { --btn-bg: var(--pine); --btn-line: var(--pine); }
+.btn--ghost:hover { --btn-bg: rgb(243 235 223 / 0.12); }
+.btn .arrow { transition: transform var(--dur-mid) var(--ease-out); }
+.btn:hover .arrow { transform: translateX(4px); }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* Fill sweep on solid buttons */
+.btn--solid, .btn--ghost { overflow: hidden; isolation: isolate; }
+.btn--ghost::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--ink);
+  transform: scaleY(0);
+  transform-origin: 50% 100%;
+  transition: transform 520ms var(--ease-out);
+}
+.btn--ghost:hover { color: var(--bg, var(--obsidian)); }
+.btn--ghost:hover::before { transform: scaleY(1); }
+
+/* --- View transitions between documents (progressive enhancement) --- */
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-old(root) { animation: vt-out 600ms cubic-bezier(0.65, 0, 0.35, 1) both; }
+  ::view-transition-new(root) { animation: vt-in 900ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+}
+@keyframes vt-out { to { opacity: 0; transform: translateY(-3%); filter: blur(6px); } }
+@keyframes vt-in { from { clip-path: inset(48% 0 48% 0); } to { clip-path: inset(0 0 0 0); } }
+
+/* --- Figures --------------------------------------------------------- */
+.frame {
+  position: relative;
+  overflow: hidden;
+  background: var(--obsidian-2);
+}
+.frame picture { width: 100%; height: 100%; }
+.frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* --- Custom cursor (fine pointers only; form fields keep the native one) */
+html.has-cursor body, html.has-cursor a, html.has-cursor button, html.has-cursor label { cursor: none; }
+html.has-cursor input, html.has-cursor textarea, html.has-cursor select { cursor: auto; }
+
+/* --- Lenis ------------------------------------------------------------ */
+html.lenis-on { scroll-behavior: auto; }
+html.lenis-on body { overscroll-behavior: none; }
+html.is-loading, html.is-loading body { overflow: hidden; }
+
+/* SplitText masks: keep descenders and italics inside the mask. */
+.split-line { padding-bottom: 0.08em; margin-bottom: -0.08em; }
+
+/* --- Hero pre-hydration states -------------------------------------
+   `motion` is added by an inline script only when JS runs and the user
+   accepts motion; a 4 s failsafe removes it if the bundle never starts. */
+/* Desktop only: on compact screens the hero is visible from the HTML (LCP). */
+@media (min-width: 1024px) {
+  .motion [data-hero-hide] { visibility: hidden; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Art-directed portrait branch: use the portrait asset's own focal point. */
+@media (max-aspect-ratio: 3/4) {
+  img[data-portrait] { object-position: var(--portrait-position) !important; }
+}
+
+/* --- Label roll (RollText) ------------------------------------------- */
+.roll {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  line-height: 1.3;
+}
+.roll > span {
+  display: inline-block;
+  transition: transform 650ms var(--ease-out);
+}
+.roll > span::after {
+  content: attr(data-text);
+  content: attr(data-text) / '';
+  position: absolute;
+  left: 0;
+  top: 100%;
+  font-style: italic;
+}
+a:hover .roll > span,
+button:hover .roll > span,
+a:focus-visible .roll > span,
+button:focus-visible .roll > span { transform: translateY(-100%); }
+
+/* --- Giant chapter numerals (decorative, behind the intro) ----------- */
+main > section { isolation: isolate; }
+main > section:has(.chapter-mark[data-num]) { overflow: clip; }
+.chapter-mark[data-num] { position: relative; }
+.chapter-mark[data-num]::after {
+  content: attr(data-num);
+  content: attr(data-num) / '';
+  position: absolute;
+  left: -0.05em;
+  top: 0;
+  z-index: -1;
+  font-family: var(--font-serif);
+  font-size: clamp(9rem, 27vw, 27rem);
+  font-weight: 400;
+  line-height: 0.8;
+  letter-spacing: -0.04em;
+  text-transform: none;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--rule);
+  transform: translateY(calc(-84% + var(--num-y, 0px)));
+  pointer-events: none;
+  user-select: none;
+}
+@media (max-width: 767px) {
+  .chapter-mark[data-num]::after { font-size: 7.5rem; transform: translateY(calc(-125% + var(--num-y, 0px))); }
+}
+
+/* --- Film grain: a still, low-contrast emulsion; it only flickers with motion. */
+body::after {
+  content: '';
+  position: fixed;
+  inset: -50%;
+  z-index: 80;
+  pointer-events: none;
+  opacity: 0.06;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 1.6 -0.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (prefers-reduced-motion: no-preference) {
+  html.motion body::after { animation: grain 0.9s steps(6) infinite; }
+}
+@keyframes grain {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-3%, 2%); }
+  40% { transform: translate(2%, -4%); }
+  60% { transform: translate(-4%, -1%); }
+  80% { transform: translate(3%, 3%); }
+  100% { transform: translate(-1%, 1%); }
+}
+
+/* --- Scrollbar: thin and quiet, in the palette ------------------------ */
+html { scrollbar-width: thin; scrollbar-color: var(--bronze) var(--obsidian); }
+html::-webkit-scrollbar { width: 10px; }
+html::-webkit-scrollbar-track { background: var(--obsidian); }
+html::-webkit-scrollbar-thumb { background: var(--bronze); border: 2px solid var(--obsidian); border-radius: 10px; }
+
+/* --- Micro-interactions (Increment 9) --------------------------------- */
+@media (prefers-reduced-motion: no-preference) {
+  /* Focus ring draws in: offset eases from 8px to 3px. */
+  :focus-visible { animation: focus-draw 260ms var(--ease-out); }
+  @keyframes focus-draw { from { outline-offset: 9px; outline-color: transparent; } to { outline-offset: 3px; } }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  /* Text links: the underline draws in from the left and leaves to the right. */
+  a.u-link, .prose a {
+    text-decoration: none;
+    background: linear-gradient(currentColor, currentColor) 100% 100% / 0% 1px no-repeat;
+    transition: background-size 560ms var(--ease-out);
+    padding-bottom: 2px;
+  }
+  a.u-link:hover, .prose a:hover, a.u-link:focus-visible, .prose a:focus-visible { background-position: 0% 100%; background-size: 100% 1px; }
+  /* Linked photographs lean in slowly. */
+  a:has(> img), a:has(> picture) { overflow: hidden; display: inline-block; }
+  a:has(> img) img, a:has(> picture) img { transition: transform 1200ms var(--ease-out); }
+  a:has(> img):hover img, a:has(> picture):hover img { transform: scale(1.04); }
+  /* Variable-weight labels warm up while a chapter scrolls through. */
+  .label { transition: font-variation-settings 600ms var(--ease-out); }
+}

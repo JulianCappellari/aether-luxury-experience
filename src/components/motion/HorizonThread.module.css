@@ -1,0 +1,25 @@
+.thread {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, var(--hour-accent, var(--champagne)) 12%, var(--hour-accent, var(--champagne)) 88%, transparent 100%);
+  z-index: var(--z-thread);
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+.glint {
+  position: absolute;
+  top: -2px;
+  width: 5px;
+  height: 5px;
+  margin-left: -2px;
+  border-radius: 50%;
+  background: var(--hour-accent, var(--champagne));
+  box-shadow: 0 0 8px 1px var(--hour-accent, var(--champagne));
+}
+@media (max-width: 1023.98px), (prefers-reduced-motion: reduce) {
+  .thread { display: none; }
+}

@@ -1,0 +1,28 @@
+.band {
+  overflow: hidden;
+  padding-block: clamp(28px, 4.5vw, 64px);
+  background: var(--obsidian);
+  color: var(--ivory);
+  border-block: 1px solid rgb(208 181 138 / 0.2);
+  user-select: none;
+}
+.paper { background: var(--paper); color: var(--obsidian); border-color: rgb(110 86 64 / 0.3); }
+.track { display: flex; width: max-content; will-change: transform; }
+.row { display: flex; flex: none; }
+.fill, .outline {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-serif);
+  font-size: clamp(3.25rem, 9vw, 9.5rem);
+  line-height: 1;
+  white-space: nowrap;
+  padding-right: 0.35em;
+}
+.outline {
+  font-style: italic;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--champagne);
+}
+.paper .outline { -webkit-text-stroke-color: var(--bronze); }
+.sep { padding-left: 0.35em; color: var(--champagne); font-style: normal; -webkit-text-stroke: 0; }
+.paper .sep { color: var(--bronze); }

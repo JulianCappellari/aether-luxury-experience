@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "aether-static", "runtimeExecutable": "node", "runtimeArgs": ["scripts/serve-static.mjs", "out"], "port": 4173 },
+    { "name": "aether-dev", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 3000 }
+  ]
+}

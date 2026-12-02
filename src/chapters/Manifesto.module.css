@@ -1,0 +1,125 @@
+.manifesto {
+  position: relative;
+  padding-block: var(--space-section);
+  overflow: clip;
+}
+
+.stage {
+  position: relative;
+}
+
+.statementWrap { position: relative; z-index: 1; }
+
+.statement {
+  font-family: var(--font-serif);
+  font-size: clamp(2.1rem, 5.1vw, 5.4rem);
+  line-height: 1.08;
+  letter-spacing: -0.012em;
+  max-width: 19ch;
+  text-wrap: pretty;
+}
+
+.word { display: inline; }
+
+.pill {
+  display: inline-block;
+  width: 1.9em;
+  height: 0.78em;
+  margin-inline: 0.12em;
+  vertical-align: -0.04em;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--obsidian-2);
+}
+.pill img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Static (no JS, compact, reduced motion): the cut-out word sits below. */
+.zoom {
+  position: relative;
+  margin-top: clamp(64px, 9vw, 140px);
+  padding-inline: var(--margin);
+  text-align: center;
+}
+.zoomImage { display: none; }
+.zoomKicker { display: none; }
+
+.zoomWord {
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-size: clamp(4rem, 23vw, 30rem);
+  line-height: 0.82;
+  letter-spacing: -0.02em;
+  color: transparent;
+  background-color: var(--champagne);
+  background-size: cover;
+  background-position: 50% 55%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  user-select: none;
+}
+.zoomWord span { display: inline-block; }
+
+/* ---- Staged (desktop + motion, set by the component) ------------------ */
+.manifesto[data-staged] { padding-block: 0; }
+.manifesto[data-staged] .stage {
+  height: 100vh;
+  height: 100svh;
+  display: grid;
+  align-items: center;
+}
+.manifesto[data-staged] .statement { max-width: 21ch; }
+.manifesto[data-staged] .zoom {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.manifesto[data-staged] .knock {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: var(--obsidian);
+  /* darken: the plate keeps its colour, the white word shows the photo beneath */
+  mix-blend-mode: darken;
+  will-change: transform;
+  visibility: hidden;
+}
+.manifesto[data-staged] .zoomWord {
+  color: #fff;
+  background: none !important;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+}
+.manifesto[data-staged] .zoomImage {
+  display: block;
+  position: absolute;
+  inset: 0;
+  visibility: hidden;
+}
+.manifesto[data-staged] .zoomImage picture,
+.manifesto[data-staged] .zoomImage img { width: 100%; height: 100%; }
+.manifesto[data-staged] .zoomImage img { object-fit: cover; }
+.zoomShade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgb(23 26 24 / 0.6), rgb(23 26 24 / 0) 40%);
+}
+.zoomCaption {
+  position: absolute;
+  left: var(--margin);
+  bottom: clamp(24px, 4vw, 48px);
+  color: var(--ivory);
+}
+.manifesto[data-staged] .zoomKicker {
+  display: block;
+  position: absolute;
+  bottom: clamp(32px, 6vh, 72px);
+  left: 50%;
+  translate: -50% 0;
+  color: var(--accent);
+  visibility: hidden;
+}

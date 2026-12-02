@@ -1,0 +1,2015 @@
+{
+  "version": 1,
+  "summary": {
+    "logicalStatuses": {
+      "FINAL": 29,
+      "DRAFT": 1,
+      "PLACEHOLDER": 1,
+      "BLOCKED": 5
+    },
+    "publicFiles": 55,
+    "publicBytes": 5881463,
+    "originalPngs": 19
+  },
+  "assets": [
+    {
+      "id": "H01",
+      "name": "The Arrival · Golden Shore",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P0",
+      "chapters": [
+        "01",
+        "04"
+      ],
+      "focalPoint": [
+        0.68,
+        0.5
+      ],
+      "copySafeRect": [
+        0.05,
+        0.14,
+        0.28,
+        0.31
+      ],
+      "behavior": "Hero horizontal y estado dorado L02. Reservar una zona de texto hacia la izquierda. Comprobar degradado o tinta según el brillo y el recorte.",
+      "mobile": "H02",
+      "poster": "P01",
+      "fallback": "P01 o JPEG de H01",
+      "altEs": "Residencia de caliza y vidrio sobre una costa rocosa, con el lago y las montañas al fondo.",
+      "dependencies": [],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Medio LCP previsto. Cargar solo la rama elegida por picture.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/H01.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1672,
+        "height": 941,
+        "aspectRatio": "1672:941",
+        "bytes": 2604217,
+        "sha256": "088ded226562f54783907d9a334501f886a4bd3ed5a46e6f1c95daa70ffa5125"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/hero/arrival.webp",
+          "url": "/assets/aether/hero/arrival.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1672,
+          "height": 941,
+          "aspectRatio": "1672:941",
+          "bytes": 232414,
+          "sha256": "0dcc3185457197b8dfc1c51223dd12f70a98d90bc59cb80c46c978e27f3358f6"
+        },
+        {
+          "path": "public/assets/aether/hero/arrival-1280.webp",
+          "url": "/assets/aether/hero/arrival-1280.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 1280,
+          "height": 720,
+          "aspectRatio": "16:9",
+          "bytes": 147126,
+          "sha256": "c0a964dc12a7f37e631c3f90790d70284768dcb584401257aa00b524fb347093"
+        },
+        {
+          "path": "public/assets/aether/hero/arrival-960.webp",
+          "url": "/assets/aether/hero/arrival-960.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 960,
+          "height": 540,
+          "aspectRatio": "16:9",
+          "bytes": 86306,
+          "sha256": "f4b2de11924e793b84aa57fe4b8dba3a2290cf007fe5758c000cfbb016f6f2e3"
+        },
+        {
+          "path": "public/assets/aether/hero/arrival-1280.jpg",
+          "url": "/assets/aether/hero/arrival-1280.jpg",
+          "role": "format fallback",
+          "format": "JPEG",
+          "width": 1280,
+          "height": 720,
+          "aspectRatio": "16:9",
+          "bytes": 174144,
+          "sha256": "270e7979d56ea3418b03f366c643cf150bd365ca5a5665fcafa7809c7f367fc2"
+        }
+      ]
+    },
+    {
+      "id": "H02",
+      "name": "The Arrival · Portrait",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P0",
+      "chapters": [
+        "01"
+      ],
+      "focalPoint": [
+        0.59,
+        0.55
+      ],
+      "copySafeRect": [
+        0.08,
+        0.09,
+        0.83,
+        0.22
+      ],
+      "behavior": "Composición vertical propia. Texto oscuro sobre cielo alto o panel de contraste comprobado.",
+      "mobile": null,
+      "poster": "H02",
+      "fallback": "JPEG de H02",
+      "altEs": "El pabellón de vidrio recorre la ladera sobre una piscina frente al lago.",
+      "dependencies": [
+        "H01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Medio LCP previsto. Cargar solo la rama elegida por picture.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/H02.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 941,
+        "height": 1672,
+        "aspectRatio": "941:1672",
+        "bytes": 2518356,
+        "sha256": "9c4e1026d2180736ff5c3b548648c75acc593341da1d3acbe8df93ad1eec10bf"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/mobile/arrival.webp",
+          "url": "/assets/aether/mobile/arrival.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 941,
+          "height": 1672,
+          "aspectRatio": "941:1672",
+          "bytes": 220008,
+          "sha256": "bb05a637d4bdafcd7d36dd91d963aaf0b7dd1cd386b2a5d9a5fd0d92a4c3195c"
+        },
+        {
+          "path": "public/assets/aether/mobile/arrival-780.webp",
+          "url": "/assets/aether/mobile/arrival-780.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 780,
+          "height": 1386,
+          "aspectRatio": "130:231",
+          "bytes": 163478,
+          "sha256": "3baa329848eb915a6a0bb9f8f9bc5c2b61379d8222ca000d7677bf2bd0601d5c"
+        },
+        {
+          "path": "public/assets/aether/mobile/arrival-540.webp",
+          "url": "/assets/aether/mobile/arrival-540.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 540,
+          "height": 959,
+          "aspectRatio": "540:959",
+          "bytes": 85452,
+          "sha256": "f09c535d83cabd76698b40d4ef2ca0d3cf86567196370a85c32fb532bfd7cd83"
+        },
+        {
+          "path": "public/assets/aether/mobile/arrival-780.jpg",
+          "url": "/assets/aether/mobile/arrival-780.jpg",
+          "role": "format fallback",
+          "format": "JPEG",
+          "width": 780,
+          "height": 1386,
+          "aspectRatio": "130:231",
+          "bytes": 192725,
+          "sha256": "f2941b21561ac55c462f3024e4957721dd7bf9e06c06a470241236a86a99082b"
+        }
+      ]
+    },
+    {
+      "id": "P01",
+      "name": "Poster de llegada",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P0",
+      "chapters": [
+        "01"
+      ],
+      "focalPoint": [
+        0.68,
+        0.5
+      ],
+      "copySafeRect": [
+        0.05,
+        0.14,
+        0.28,
+        0.31
+      ],
+      "behavior": "Vista ligera de la apertura y poster previsto para V01. Comparte encuadre con H01.",
+      "mobile": "H02",
+      "poster": null,
+      "fallback": "JPEG de H01",
+      "altEs": "Residencia a orillas del lago al final de la tarde.",
+      "dependencies": [
+        "H01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/H01.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1672,
+        "height": 941,
+        "aspectRatio": "1672:941",
+        "bytes": 2604217,
+        "sha256": "088ded226562f54783907d9a334501f886a4bd3ed5a46e6f1c95daa70ffa5125"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/hero/arrival-poster.webp",
+          "url": "/assets/aether/hero/arrival-poster.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 960,
+          "height": 540,
+          "aspectRatio": "16:9",
+          "bytes": 86306,
+          "sha256": "f4b2de11924e793b84aa57fe4b8dba3a2290cf007fe5758c000cfbb016f6f2e3"
+        }
+      ]
+    },
+    {
+      "id": "A01",
+      "name": "The South Façade",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P1",
+      "chapters": [
+        "02",
+        "06"
+      ],
+      "focalPoint": [
+        0.51,
+        0.53
+      ],
+      "copySafeRect": null,
+      "behavior": "Mantener ambos extremos del edificio. Usar texto fuera de imagen.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "D02",
+      "altEs": "Fachada de un nivel con suite de nogal, pabellón de vidrio, muro de caliza y piscina.",
+      "dependencies": [
+        "H01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/A01.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1672,
+        "height": 941,
+        "aspectRatio": "1672:941",
+        "bytes": 3007280,
+        "sha256": "e621eb4c7937cdc093a09eab2f76537673438457afa12148484e0f9efcbdf0c1"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/architecture/south-facade.webp",
+          "url": "/assets/aether/architecture/south-facade.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1672,
+          "height": 941,
+          "aspectRatio": "1672:941",
+          "bytes": 319066,
+          "sha256": "b2ec216e510537c3ad6da9f8b6a32e3f3110d8096cc8afb64af64d3f959a81a9"
+        },
+        {
+          "path": "public/assets/aether/architecture/south-facade-960.webp",
+          "url": "/assets/aether/architecture/south-facade-960.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 960,
+          "height": 540,
+          "aspectRatio": "16:9",
+          "bytes": 125176,
+          "sha256": "eadc9310266992537f6550168c8e87f5a153efd5d262e3ee4bcf1cd6a1e53cd6"
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "name": "Terrace Threshold",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P1",
+      "chapters": [
+        "02",
+        "03",
+        "06"
+      ],
+      "focalPoint": [
+        0.58,
+        0.59
+      ],
+      "copySafeRect": null,
+      "behavior": "Diagonal del alero y línea de piscina para emparejar con el living. No usar como empalme de cámara continuo.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "A01 o T04",
+      "altEs": "Terraza de piedra entre ventanales de bronce y una piscina paralela al lago.",
+      "dependencies": [
+        "H01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/A02.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1672,
+        "height": 941,
+        "aspectRatio": "1672:941",
+        "bytes": 2594019,
+        "sha256": "ab7a4d6286a017cb314b9e981b2d787f00c1c0d5eacf12f6317375075036b168"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/architecture/terrace-threshold.webp",
+          "url": "/assets/aether/architecture/terrace-threshold.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1672,
+          "height": 941,
+          "aspectRatio": "1672:941",
+          "bytes": 217516,
+          "sha256": "fcf884e7ae03d7af2513d846162b3c3642dd43f9b33abf683a15fa6d98b2d8e8"
+        },
+        {
+          "path": "public/assets/aether/architecture/terrace-threshold-960.webp",
+          "url": "/assets/aether/architecture/terrace-threshold-960.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 960,
+          "height": 540,
+          "aspectRatio": "16:9",
+          "bytes": 89656,
+          "sha256": "48833811b00f63eab2207baae148363d58c0a20eb47b9b02f1e09a04bbd6a1b1"
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "name": "The Shoreline",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P4",
+      "chapters": [
+        "02",
+        "06"
+      ],
+      "focalPoint": [
+        0.6,
+        0.55
+      ],
+      "copySafeRect": null,
+      "behavior": "Vista elevada de contexto. No usar proporciones del render para cotejar cotas de planta.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "A01",
+      "altEs": "Vista elevada de la casa, la piscina y los repliegues de la costa del lago.",
+      "dependencies": [
+        "A01",
+        "H01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/A03.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1672,
+        "height": 941,
+        "aspectRatio": "1672:941",
+        "bytes": 3061125,
+        "sha256": "8920bebc325cb9c4f9b25826d96a4f61bf19ea27648d735ed2106846cb027023"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/architecture/shoreline-overview.webp",
+          "url": "/assets/aether/architecture/shoreline-overview.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1672,
+          "height": 941,
+          "aspectRatio": "1672:941",
+          "bytes": 330304,
+          "sha256": "d4c6a2b9a526a32054b6cc9650fc34dc45b259421e5c4e31c79d818cfc021bc4"
+        },
+        {
+          "path": "public/assets/aether/architecture/shoreline-overview-960.webp",
+          "url": "/assets/aether/architecture/shoreline-overview-960.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 960,
+          "height": 540,
+          "aspectRatio": "16:9",
+          "bytes": 128612,
+          "sha256": "21d8c520da3db1f0283d8e174c885e467cbdc69ff9e7bf9c53091d53e9ddac02"
+        }
+      ]
+    },
+    {
+      "id": "I01",
+      "name": "The Living Room",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P1",
+      "chapters": [
+        "03",
+        "06"
+      ],
+      "focalPoint": [
+        0.57,
+        0.59
+      ],
+      "copySafeRect": null,
+      "behavior": "Panorama interior. Mantener sofá, mesa y horizonte en un mismo encuadre.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "T01",
+      "altEs": "Sofá de lino y mesa baja de piedra oscura frente al lago enmarcado por ventanales.",
+      "dependencies": [
+        "H01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/I01.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1672,
+        "height": 941,
+        "aspectRatio": "1672:941",
+        "bytes": 2539027,
+        "sha256": "97d44c1934a42b6153215e6347f75bca6be9bb1b8db23400b36716b978bc9576"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/interiors/living.webp",
+          "url": "/assets/aether/interiors/living.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1672,
+          "height": 941,
+          "aspectRatio": "1672:941",
+          "bytes": 202306,
+          "sha256": "fc1976972b1b4180967790cac86f9ce10df90aaffefc7897c5184d025daacb01"
+        },
+        {
+          "path": "public/assets/aether/interiors/living-960.webp",
+          "url": "/assets/aether/interiors/living-960.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 960,
+          "height": 540,
+          "aspectRatio": "16:9",
+          "bytes": 73488,
+          "sha256": "38525bbf0b74bba9783fe041e6cd3e3fb48af4006179c2680b25d0a2a5ee27ad"
+        }
+      ]
+    },
+    {
+      "id": "I02",
+      "name": "The Kitchen",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P1",
+      "chapters": [
+        "03",
+        "06"
+      ],
+      "focalPoint": [
+        0.58,
+        0.62
+      ],
+      "copySafeRect": null,
+      "behavior": "Plano medio con isla y vista. Tratar como fotografía editorial independiente del living.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "T02",
+      "altEs": "Isla de nogal y piedra con una mesa de comedor junto a la cristalera.",
+      "dependencies": [
+        "I01",
+        "H01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/I02.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "aspectRatio": "4:3",
+        "bytes": 2339068,
+        "sha256": "061b6ffa03a7447a05b76aff9ed879e86a175c299bfe765c1f966b05b4d4b5a3"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/interiors/kitchen.webp",
+          "url": "/assets/aether/interiors/kitchen.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1448,
+          "height": 1086,
+          "aspectRatio": "4:3",
+          "bytes": 156792,
+          "sha256": "1c9a86d79751f106df57770a8d8b2e9a7d436cb97cf99f691d539cc190d1cf94"
+        },
+        {
+          "path": "public/assets/aether/interiors/kitchen-960.webp",
+          "url": "/assets/aether/interiors/kitchen-960.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 960,
+          "height": 720,
+          "aspectRatio": "4:3",
+          "bytes": 75870,
+          "sha256": "de1bf4da5adc608c9c93da3b47006279e28ca99816e33e6b1b736dac784d053f"
+        }
+      ]
+    },
+    {
+      "id": "I03",
+      "name": "The West Suite",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P1",
+      "chapters": [
+        "03",
+        "06"
+      ],
+      "focalPoint": [
+        0.54,
+        0.63
+      ],
+      "copySafeRect": null,
+      "behavior": "Conservar la relación entre ventana única y cama. En móvil sirve el formato nativo.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "T03",
+      "altEs": "Cama baja de lino junto a una sola ventana profunda con vista al lago.",
+      "dependencies": [
+        "H01",
+        "A01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/I03.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "aspectRatio": "4:3",
+        "bytes": 2468040,
+        "sha256": "ab23fdd17c6356dd985c5892fee14417e5563b117c9053537f27eab6feeb931f"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/interiors/west-suite.webp",
+          "url": "/assets/aether/interiors/west-suite.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1448,
+          "height": 1086,
+          "aspectRatio": "4:3",
+          "bytes": 165460,
+          "sha256": "94fbbf0ab74ff3fa05892b3848aa9d9a76aa9af2734645badab0d40b590d3faa"
+        },
+        {
+          "path": "public/assets/aether/interiors/west-suite-960.webp",
+          "url": "/assets/aether/interiors/west-suite-960.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 960,
+          "height": 720,
+          "aspectRatio": "4:3",
+          "bytes": 77312,
+          "sha256": "6931def959491a9cfa98de57233d390f8c9089a4f4519d52e383f7816dd0e1b5"
+        }
+      ]
+    },
+    {
+      "id": "L01",
+      "name": "Morning",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P2",
+      "chapters": [
+        "04"
+      ],
+      "focalPoint": [
+        0.66,
+        0.53
+      ],
+      "copySafeRect": null,
+      "behavior": "Relighting editorial. Activar con un corte; mantener el ratio nativo en todos los estados.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "H01",
+      "altEs": "Primera luz fría sobre el lago y luz rasante desde el este sobre la casa.",
+      "dependencies": [
+        "H01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/L01.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1672,
+        "height": 941,
+        "aspectRatio": "1672:941",
+        "bytes": 2522119,
+        "sha256": "b6759534dbd48252d95afed478856551f56c12ebbcb68e9c608ea6c72bca4e3b"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/lighting/morning.webp",
+          "url": "/assets/aether/lighting/morning.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1672,
+          "height": 941,
+          "aspectRatio": "1672:941",
+          "bytes": 222548,
+          "sha256": "092b73757be6ada52ea0d211ecd716ef28c4f9ee2830a96396f3db112d7ea8f6"
+        },
+        {
+          "path": "public/assets/aether/lighting/morning-960.webp",
+          "url": "/assets/aether/lighting/morning-960.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 960,
+          "height": 540,
+          "aspectRatio": "16:9",
+          "bytes": 85770,
+          "sha256": "f4d6c4fdf470b5e69cc83b942d041b0409f36982e81a5ed20948a408ef21be11"
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "name": "Golden Hour",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P2",
+      "chapters": [
+        "04"
+      ],
+      "focalPoint": [
+        0.66,
+        0.53
+      ],
+      "copySafeRect": null,
+      "behavior": "Estado por defecto. Usa exactamente el archivo H01.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "P01",
+      "altEs": "Sol bajo de tarde sobre caliza, nogal y agua.",
+      "dependencies": [
+        "H01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": "H01",
+      "original": {
+        "path": "production/aether/originals/H01.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1672,
+        "height": 941,
+        "aspectRatio": "1672:941",
+        "bytes": 2604217,
+        "sha256": "088ded226562f54783907d9a334501f886a4bd3ed5a46e6f1c95daa70ffa5125"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/hero/arrival.webp",
+          "url": "/assets/aether/hero/arrival.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1672,
+          "height": 941,
+          "aspectRatio": "1672:941",
+          "bytes": 232414,
+          "sha256": "0dcc3185457197b8dfc1c51223dd12f70a98d90bc59cb80c46c978e27f3358f6"
+        },
+        {
+          "path": "public/assets/aether/hero/arrival-1280.webp",
+          "url": "/assets/aether/hero/arrival-1280.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 1280,
+          "height": 720,
+          "aspectRatio": "16:9",
+          "bytes": 147126,
+          "sha256": "c0a964dc12a7f37e631c3f90790d70284768dcb584401257aa00b524fb347093"
+        },
+        {
+          "path": "public/assets/aether/hero/arrival-960.webp",
+          "url": "/assets/aether/hero/arrival-960.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 960,
+          "height": 540,
+          "aspectRatio": "16:9",
+          "bytes": 86306,
+          "sha256": "f4b2de11924e793b84aa57fe4b8dba3a2290cf007fe5758c000cfbb016f6f2e3"
+        },
+        {
+          "path": "public/assets/aether/hero/arrival-1280.jpg",
+          "url": "/assets/aether/hero/arrival-1280.jpg",
+          "role": "format fallback",
+          "format": "JPEG",
+          "width": 1280,
+          "height": 720,
+          "aspectRatio": "16:9",
+          "bytes": 174144,
+          "sha256": "270e7979d56ea3418b03f366c643cf150bd365ca5a5665fcafa7809c7f367fc2"
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "name": "Blue Hour",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P2",
+      "chapters": [
+        "01",
+        "04"
+      ],
+      "focalPoint": [
+        0.66,
+        0.53
+      ],
+      "copySafeRect": null,
+      "behavior": "Relighting editorial. Variante estática opcional de apertura en escritorio.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "H01",
+      "altEs": "La luz cálida del interior se refleja en la piscina bajo un cielo de hora azul.",
+      "dependencies": [
+        "H01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/L03.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1672,
+        "height": 941,
+        "aspectRatio": "1672:941",
+        "bytes": 2301689,
+        "sha256": "4dd6739d3472bb675e75269f2f332f56f066ea0f089bdcb0e64a0cf3f5ec75a9"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/lighting/blue-hour.webp",
+          "url": "/assets/aether/lighting/blue-hour.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1672,
+          "height": 941,
+          "aspectRatio": "1672:941",
+          "bytes": 156970,
+          "sha256": "1ba8e4b0646f5e047c559cd06ee21fb9503ac968da3b94bd942a2cc1ac144742"
+        },
+        {
+          "path": "public/assets/aether/lighting/blue-hour-960.webp",
+          "url": "/assets/aether/lighting/blue-hour-960.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 960,
+          "height": 540,
+          "aspectRatio": "16:9",
+          "bytes": 62376,
+          "sha256": "654d3722b273591f87b77f874daeaf9f8a475b173e36758d738ded10af1993eb"
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "name": "Night",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P2",
+      "chapters": [
+        "04"
+      ],
+      "focalPoint": [
+        0.66,
+        0.53
+      ],
+      "copySafeRect": null,
+      "behavior": "Relighting editorial nocturno. Usar corte directo y subtítulo externo al área iluminada.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "L03",
+      "altEs": "Los interiores iluminados dibujan el pabellón frente al lago oscuro.",
+      "dependencies": [
+        "H01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/L04.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1672,
+        "height": 941,
+        "aspectRatio": "1672:941",
+        "bytes": 2002358,
+        "sha256": "5a4af0467ac20e9028c8955f252cd2fb40bcd033a5c8072504b5412e3ce30107"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/lighting/night.webp",
+          "url": "/assets/aether/lighting/night.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1672,
+          "height": 941,
+          "aspectRatio": "1672:941",
+          "bytes": 107508,
+          "sha256": "77b510f431b06a8b9c35e0d311016d8725727449df78e5b9a180ac6bf21df36e"
+        },
+        {
+          "path": "public/assets/aether/lighting/night-960.webp",
+          "url": "/assets/aether/lighting/night-960.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 960,
+          "height": 540,
+          "aspectRatio": "16:9",
+          "bytes": 42456,
+          "sha256": "ae746c21de940ebefb3526eb32696ad48ed5476781f034f73ba40baf20da70c3"
+        }
+      ]
+    },
+    {
+      "id": "M01",
+      "name": "Stone and Patinated Bronze",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P3",
+      "chapters": [
+        "05"
+      ],
+      "focalPoint": [
+        0.49,
+        0.55
+      ],
+      "copySafeRect": null,
+      "behavior": "Detalle de umbral. Mantener junta vertical completa.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "A02",
+      "altEs": "Junta entre un montante de bronce oscuro y un umbral de caliza porosa.",
+      "dependencies": [
+        "A01",
+        "A02"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/M01.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1254,
+        "height": 1254,
+        "aspectRatio": "1:1",
+        "bytes": 2448139,
+        "sha256": "4af5a9d337ba7c25a4844c57e3ef235321a240e055fc7956a6d9fef38c7bcb7b"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/materials/limestone-bronze.webp",
+          "url": "/assets/aether/materials/limestone-bronze.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1254,
+          "height": 1254,
+          "aspectRatio": "1:1",
+          "bytes": 179058,
+          "sha256": "c8210934266f9e57ae54a4f75221246e82befdaa8f4f96c08180ff7e1eb0a853"
+        },
+        {
+          "path": "public/assets/aether/materials/limestone-bronze-720.webp",
+          "url": "/assets/aether/materials/limestone-bronze-720.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 720,
+          "height": 720,
+          "aspectRatio": "1:1",
+          "bytes": 73830,
+          "sha256": "681c8a7c21164886621696d12562a4f2cf1302124504a4de9a3c68ee6b1e8272"
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "name": "Smoked Walnut",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P3",
+      "chapters": [
+        "05"
+      ],
+      "focalPoint": [
+        0.59,
+        0.49
+      ],
+      "copySafeRect": null,
+      "behavior": "Macro editorial para alternar con piedra. Su relieve no se usa como textura repetible.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "I03",
+      "altEs": "Veta vertical y sombra entre listones de nogal ahumado.",
+      "dependencies": [
+        "H01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/M02.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1254,
+        "height": 1254,
+        "aspectRatio": "1:1",
+        "bytes": 2340307,
+        "sha256": "14dab068bc803eab63372553520fe046057ea9c2a1b398e75808c307d0b242bd"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/materials/smoked-walnut.webp",
+          "url": "/assets/aether/materials/smoked-walnut.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1254,
+          "height": 1254,
+          "aspectRatio": "1:1",
+          "bytes": 156042,
+          "sha256": "a6e31fc6ea8c83a5ef84575841c199c429bc9e26392433880a1792d41fc46337"
+        },
+        {
+          "path": "public/assets/aether/materials/smoked-walnut-720.webp",
+          "url": "/assets/aether/materials/smoked-walnut-720.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 720,
+          "height": 720,
+          "aspectRatio": "1:1",
+          "bytes": 52116,
+          "sha256": "5c78e0006ef79bee5d7c77c3fcd9aec14ef4add66fba4c4f8eabe4a8e7801242"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "name": "The Infinity Edge",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P3",
+      "chapters": [
+        "05"
+      ],
+      "focalPoint": [
+        0.62,
+        0.62
+      ],
+      "copySafeRect": null,
+      "behavior": "Macro definitivo del rebose, con reflejos abstractos y sin vista directa de fachada.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "A02",
+      "altEs": "Ondas oscuras atraviesan un borde fino de caliza con reflejos ámbar.",
+      "dependencies": [
+        "H01",
+        "A02",
+        "M03-D"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/M03R.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1254,
+        "height": 1254,
+        "aspectRatio": "1:1",
+        "bytes": 2217810,
+        "sha256": "133ea2c9c02bd48de40217c19b23b6f62e78b1616b9d6614108e90039849eca9"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/materials/infinity-edge.webp",
+          "url": "/assets/aether/materials/infinity-edge.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1254,
+          "height": 1254,
+          "aspectRatio": "1:1",
+          "bytes": 157866,
+          "sha256": "e912a922527dd538bc5dd17b2f05f00b97410447e357fb18a6b702c65f3ac6a9"
+        },
+        {
+          "path": "public/assets/aether/materials/infinity-edge-720.webp",
+          "url": "/assets/aether/materials/infinity-edge-720.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 720,
+          "height": 720,
+          "aspectRatio": "1:1",
+          "bytes": 72750,
+          "sha256": "c79ce1a874fab7a732a8c4057c371957dded5d5ff1430c2ca13f617d190ab5d4"
+        }
+      ]
+    },
+    {
+      "id": "M03-D",
+      "name": "The Infinity Edge · Primera prueba",
+      "status": "DRAFT",
+      "type": "raster",
+      "priority": "P3",
+      "chapters": [
+        "05"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Original de prueba. El límite entre fachada y agua se confunde. Se conserva para trazabilidad.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "M03",
+      "altEs": null,
+      "dependencies": [
+        "H01",
+        "A02"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": null,
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/M03.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1254,
+        "height": 1254,
+        "aspectRatio": "1:1",
+        "bytes": 2407564,
+        "sha256": "e2b550d82658c3ea6b33a9200fa59ec6d253709e9e09dbbfd7ff23e63044d054"
+      },
+      "files": []
+    },
+    {
+      "id": "D01",
+      "name": "Residence Plan",
+      "status": "FINAL",
+      "type": "vector",
+      "priority": "P3",
+      "chapters": [
+        "06"
+      ],
+      "focalPoint": [
+        0.5,
+        0.54
+      ],
+      "copySafeRect": null,
+      "behavior": "Ilustración sin hotspots incrustados. Usar contain y coordenadas de D03.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "WebP de D01 y lista de ambientes",
+      "altEs": "Planta de la residencia con acceso al norte y terraza y piscina al sur.",
+      "dependencies": [],
+      "source": "Original AETHER",
+      "license": "Original del proyecto, sin stock de terceros.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": null,
+      "files": [
+        {
+          "path": "public/assets/aether/diagrams/residence-plan.svg",
+          "url": "/assets/aether/diagrams/residence-plan.svg",
+          "role": "primary",
+          "format": "SVG",
+          "width": 900,
+          "height": 640,
+          "aspectRatio": "45:32",
+          "bytes": 4323,
+          "sha256": "0a2cfb776f2de52ad924b5e0244bb8f14deea0adfda9c8ab9bc77ec69fc73a7a"
+        },
+        {
+          "path": "public/assets/aether/diagrams/residence-plan.webp",
+          "url": "/assets/aether/diagrams/residence-plan.webp",
+          "role": "format fallback",
+          "format": "WEBP",
+          "width": 900,
+          "height": 640,
+          "aspectRatio": "45:32",
+          "bytes": 20286,
+          "sha256": "52f0c203cf8d2b5f31c41f987d63e6691eb15c4bfc3d36755058bc76b2fb7e40"
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "name": "South Elevation",
+      "status": "FINAL",
+      "type": "vector",
+      "priority": "P3",
+      "chapters": [
+        "02",
+        "06"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Elevación ilustrativa con tres tramos y la losa continua.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "WebP de D02 o A01",
+      "altEs": "Elevación esquemática de oeste a este con nogal, vidrio y caliza.",
+      "dependencies": [
+        "D01",
+        "A01"
+      ],
+      "source": "Original AETHER",
+      "license": "Original del proyecto, sin stock de terceros.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": null,
+      "files": [
+        {
+          "path": "public/assets/aether/diagrams/south-elevation.svg",
+          "url": "/assets/aether/diagrams/south-elevation.svg",
+          "role": "primary",
+          "format": "SVG",
+          "width": 900,
+          "height": 360,
+          "aspectRatio": "5:2",
+          "bytes": 2278,
+          "sha256": "cc314d929ec4d0e0a099fd78f767dd05fad267e7c5798b9e44a38fb7e8ae92a9"
+        },
+        {
+          "path": "public/assets/aether/diagrams/south-elevation.webp",
+          "url": "/assets/aether/diagrams/south-elevation.webp",
+          "role": "format fallback",
+          "format": "WEBP",
+          "width": 900,
+          "height": 360,
+          "aspectRatio": "5:2",
+          "bytes": 11754,
+          "sha256": "80bc77e48d3151f4b4ac63229c653be6d9ea8b528bc37c1b1f8d2eedb8a95d45"
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "name": "Hotspots",
+      "status": "FINAL",
+      "type": "data",
+      "priority": "P3",
+      "chapters": [
+        "06"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Cinco anclas en el viewBox de D01 con nombre, detalle y miniatura. Usar botones HTML equivalentes.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "Lista HTML ordenada de ambientes",
+      "altEs": null,
+      "dependencies": [
+        "D01",
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05"
+      ],
+      "source": "Original AETHER",
+      "license": "Original del proyecto, sin stock de terceros.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": null,
+      "files": [
+        {
+          "path": "public/assets/aether/diagrams/hotspots.json",
+          "url": "/assets/aether/diagrams/hotspots.json",
+          "role": "primary",
+          "format": "JSON",
+          "width": null,
+          "height": null,
+          "aspectRatio": null,
+          "bytes": 1699,
+          "sha256": "44e2fcf7ef459f9fa201f07ed4b5b27ac35b6abc491ffbac69c2c6c6e775fa69"
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "name": "Light Study · Selector",
+      "status": "FINAL",
+      "type": "data",
+      "priority": "P2",
+      "chapters": [
+        "04"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Secuencia de cuatro estados estáticos. Corte a demanda, sin autoplay ni interpolación.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "H01",
+      "altEs": null,
+      "dependencies": [
+        "L01",
+        "L02",
+        "L03",
+        "L04"
+      ],
+      "source": "Original AETHER",
+      "license": "Original del proyecto, sin stock de terceros.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": null,
+      "files": [
+        {
+          "path": "public/assets/aether/sequences/light-study.json",
+          "url": "/assets/aether/sequences/light-study.json",
+          "role": "primary",
+          "format": "JSON",
+          "width": null,
+          "height": null,
+          "aspectRatio": null,
+          "bytes": 852,
+          "sha256": "a51beab7f04291db210edf8e46e58b94ea066b4e456213b9f9089d927c67d9be"
+        }
+      ]
+    },
+    {
+      "id": "C01",
+      "name": "The Private Viewing",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P2",
+      "chapters": [
+        "07"
+      ],
+      "focalPoint": [
+        0.7,
+        0.58
+      ],
+      "copySafeRect": [
+        0.05,
+        0.17,
+        0.34,
+        0.52
+      ],
+      "behavior": "Cierre panorámico nativo 3:1. Respetar el ancho o mover el CTA a un panel. Evitar cover 16:9.",
+      "mobile": "C02",
+      "poster": "C01",
+      "fallback": "L03 con texto fuera",
+      "altEs": "El interior iluminado se refleja en el agua a la derecha de un lago en penumbra.",
+      "dependencies": [
+        "H01",
+        "A01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/C01.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 2172,
+        "height": 724,
+        "aspectRatio": "3:1",
+        "bytes": 2217139,
+        "sha256": "5f6871cb55dcd01af49caa3c501ca9c8eadb39e31366f9ed7c76f02b75933710"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/closing/private-viewing.webp",
+          "url": "/assets/aether/closing/private-viewing.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 2172,
+          "height": 724,
+          "aspectRatio": "3:1",
+          "bytes": 150496,
+          "sha256": "30e3e86461b605abc0ebd8d2babb8867708051b2823eca3fcb479d3b8fdda397"
+        },
+        {
+          "path": "public/assets/aether/closing/private-viewing-1440.webp",
+          "url": "/assets/aether/closing/private-viewing-1440.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 1440,
+          "height": 480,
+          "aspectRatio": "3:1",
+          "bytes": 76100,
+          "sha256": "300c7f79a3d9dc249ea49564ce0a92b9ce0533487aa652ba85e2b8aa58653058"
+        },
+        {
+          "path": "public/assets/aether/closing/private-viewing-960.webp",
+          "url": "/assets/aether/closing/private-viewing-960.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 960,
+          "height": 320,
+          "aspectRatio": "3:1",
+          "bytes": 36452,
+          "sha256": "779905922db89235b065a7772ad7f05c2c60918248fa8fdb5740a94d3d0ea9a5"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "The Private Viewing · Portrait",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P2",
+      "chapters": [
+        "07"
+      ],
+      "focalPoint": [
+        0.57,
+        0.58
+      ],
+      "copySafeRect": [
+        0.08,
+        0.08,
+        0.83,
+        0.23
+      ],
+      "behavior": "Composición vertical de cierre. Dejar el primer tercio para titular breve y CTA con fondo sólido.",
+      "mobile": null,
+      "poster": "C02",
+      "fallback": "C01 con texto en panel",
+      "altEs": "Terraza y pabellón en hora azul con el brillo cálido del interior sobre la piscina.",
+      "dependencies": [
+        "C01",
+        "H01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/C02.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 941,
+        "height": 1672,
+        "aspectRatio": "941:1672",
+        "bytes": 2049105,
+        "sha256": "798f28a1e1d5efa0cdba7451bc57375a7171b83c4f22056ade79e2bead043375"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/mobile/private-viewing.webp",
+          "url": "/assets/aether/mobile/private-viewing.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 941,
+          "height": 1672,
+          "aspectRatio": "941:1672",
+          "bytes": 152808,
+          "sha256": "daef57b5e89ee28b45bad79c78c8fdb3f6b1a2d3def5bbfbac8d4fb220ce66b5"
+        },
+        {
+          "path": "public/assets/aether/mobile/private-viewing-780.webp",
+          "url": "/assets/aether/mobile/private-viewing-780.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 780,
+          "height": 1386,
+          "aspectRatio": "130:231",
+          "bytes": 114354,
+          "sha256": "a249833b49b15811c1fa0d96ec9755a7b2c5e1ada075bc9c65ba6c30c8b53087"
+        },
+        {
+          "path": "public/assets/aether/mobile/private-viewing-540.webp",
+          "url": "/assets/aether/mobile/private-viewing-540.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 540,
+          "height": 959,
+          "aspectRatio": "540:959",
+          "bytes": 62750,
+          "sha256": "ff57c2d6cbfd05839f6cf843ae6bf84a6fdb2323d299821aa77207a264de8504"
+        }
+      ]
+    },
+    {
+      "id": "G01",
+      "name": "Arrival · Low-resolution Preview",
+      "status": "PLACEHOLDER",
+      "type": "raster",
+      "priority": "P4",
+      "chapters": [
+        "01"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Previsualización opcional muy pequeña. Mantener color de fondo estable y reemplazar en cuanto cargue el hero.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "#171A18",
+      "altEs": null,
+      "dependencies": [
+        "H01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/H01.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1672,
+        "height": 941,
+        "aspectRatio": "1672:941",
+        "bytes": 2604217,
+        "sha256": "088ded226562f54783907d9a334501f886a4bd3ed5a46e6f1c95daa70ffa5125"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/hero/arrival-preview.webp",
+          "url": "/assets/aether/hero/arrival-preview.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 48,
+          "height": 27,
+          "aspectRatio": "16:9",
+          "bytes": 420,
+          "sha256": "370c865c81393c58b76be4149ae8c954634165652712d465ea8c4307f2c5f607"
+        }
+      ]
+    },
+    {
+      "id": "T01",
+      "name": "Miniatura · Living",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P3",
+      "chapters": [
+        "06"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Miniatura de exploración 3:2 con recorte deliberado. Mostrar la foto asociada al abrir el detalle.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "Etiqueta de ambiente o I01",
+      "altEs": null,
+      "dependencies": [
+        "I01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/I01.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1672,
+        "height": 941,
+        "aspectRatio": "1672:941",
+        "bytes": 2539027,
+        "sha256": "97d44c1934a42b6153215e6347f75bca6be9bb1b8db23400b36716b978bc9576"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/diagrams/thumbs/living.webp",
+          "url": "/assets/aether/diagrams/thumbs/living.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 360,
+          "height": 240,
+          "aspectRatio": "3:2",
+          "bytes": 14862,
+          "sha256": "ecd68d3d33fdc6f2199b61e5aa4cb7a2baf94b81ef8da62060f8de50f733f110"
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "name": "Miniatura · Kitchen",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P3",
+      "chapters": [
+        "06"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Miniatura de exploración 3:2 con recorte deliberado. Mostrar la foto asociada al abrir el detalle.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "Etiqueta de ambiente o I02",
+      "altEs": null,
+      "dependencies": [
+        "I02"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/I02.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "aspectRatio": "4:3",
+        "bytes": 2339068,
+        "sha256": "061b6ffa03a7447a05b76aff9ed879e86a175c299bfe765c1f966b05b4d4b5a3"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/diagrams/thumbs/kitchen.webp",
+          "url": "/assets/aether/diagrams/thumbs/kitchen.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 360,
+          "height": 240,
+          "aspectRatio": "3:2",
+          "bytes": 12696,
+          "sha256": "c65785fb88d81a7fe0abffd5a6fcc236b56054909bd13abe3576bac778f0f697"
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "name": "Miniatura · Suite",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P3",
+      "chapters": [
+        "06"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Miniatura de exploración 3:2 con recorte deliberado. Mostrar la foto asociada al abrir el detalle.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "Etiqueta de ambiente o I03",
+      "altEs": null,
+      "dependencies": [
+        "I03"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/I03.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1448,
+        "height": 1086,
+        "aspectRatio": "4:3",
+        "bytes": 2468040,
+        "sha256": "ab23fdd17c6356dd985c5892fee14417e5563b117c9053537f27eab6feeb931f"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/diagrams/thumbs/suite.webp",
+          "url": "/assets/aether/diagrams/thumbs/suite.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 360,
+          "height": 240,
+          "aspectRatio": "3:2",
+          "bytes": 12546,
+          "sha256": "ea0007f6dcb5e82469806dbd79193c0fb89ae738a74058610a5871f381a68008"
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "name": "Miniatura · Terrace",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P3",
+      "chapters": [
+        "06"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Miniatura de exploración 3:2 con recorte deliberado. Mostrar la foto asociada al abrir el detalle.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "Etiqueta de ambiente o A02",
+      "altEs": null,
+      "dependencies": [
+        "A02"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/A02.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1672,
+        "height": 941,
+        "aspectRatio": "1672:941",
+        "bytes": 2594019,
+        "sha256": "ab7a4d6286a017cb314b9e981b2d787f00c1c0d5eacf12f6317375075036b168"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/diagrams/thumbs/terrace.webp",
+          "url": "/assets/aether/diagrams/thumbs/terrace.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 360,
+          "height": 240,
+          "aspectRatio": "3:2",
+          "bytes": 18294,
+          "sha256": "b4866505d2fb37adf030cb305b9e51ef096190f759bc43ae8e4c3ac23a072405"
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "name": "Miniatura · Infinity Pool",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P3",
+      "chapters": [
+        "06"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Miniatura de exploración 3:2 con recorte deliberado. Mostrar la foto asociada al abrir el detalle.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "Etiqueta de ambiente o A01",
+      "altEs": null,
+      "dependencies": [
+        "A01"
+      ],
+      "source": "OpenAI ImageGen integrado",
+      "license": "Salida de ImageGen sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/A01.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1672,
+        "height": 941,
+        "aspectRatio": "1672:941",
+        "bytes": 3007280,
+        "sha256": "e621eb4c7937cdc093a09eab2f76537673438457afa12148484e0f9efcbdf0c1"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/diagrams/thumbs/pool.webp",
+          "url": "/assets/aether/diagrams/thumbs/pool.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 360,
+          "height": 240,
+          "aspectRatio": "3:2",
+          "bytes": 22816,
+          "sha256": "78938ebb6998be5998517c7df6ff2bb9dd80b3622eaf158b9838b0c268b02590"
+        }
+      ]
+    },
+    {
+      "id": "V01",
+      "name": "Approach",
+      "status": "BLOCKED",
+      "type": "video",
+      "priority": "P0",
+      "chapters": [
+        "01"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Toma continua prevista. Requiere reconstrucción de escena o generador con control verificado de geometría y cámara.",
+      "mobile": "H02",
+      "poster": "P01",
+      "fallback": "H01",
+      "altEs": null,
+      "dependencies": [
+        "H01"
+      ],
+      "source": "Pendiente",
+      "license": null,
+      "performance": null,
+      "aliasOf": null,
+      "original": null,
+      "files": []
+    },
+    {
+      "id": "V02",
+      "name": "Exterior Tracking",
+      "status": "BLOCKED",
+      "type": "video",
+      "priority": "P2",
+      "chapters": [
+        "02"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Toma continua prevista. Requiere reconstrucción de escena o generador con control verificado de geometría y cámara.",
+      "mobile": null,
+      "poster": "A02",
+      "fallback": "A02",
+      "altEs": null,
+      "dependencies": [
+        "A02"
+      ],
+      "source": "Pendiente",
+      "license": null,
+      "performance": null,
+      "aliasOf": null,
+      "original": null,
+      "files": []
+    },
+    {
+      "id": "V03",
+      "name": "Crossing the Threshold",
+      "status": "BLOCKED",
+      "type": "video",
+      "priority": "P2",
+      "chapters": [
+        "03"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Toma continua prevista. Requiere reconstrucción de escena o generador con control verificado de geometría y cámara.",
+      "mobile": null,
+      "poster": "I01",
+      "fallback": "I01",
+      "altEs": null,
+      "dependencies": [
+        "I01"
+      ],
+      "source": "Pendiente",
+      "license": null,
+      "performance": null,
+      "aliasOf": null,
+      "original": null,
+      "files": []
+    },
+    {
+      "id": "V04",
+      "name": "Time Lapse",
+      "status": "BLOCKED",
+      "type": "video",
+      "priority": "P2",
+      "chapters": [
+        "04"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Toma continua prevista. Requiere reconstrucción de escena o generador con control verificado de geometría y cámara.",
+      "mobile": null,
+      "poster": "H01",
+      "fallback": "S01",
+      "altEs": null,
+      "dependencies": [
+        "S01"
+      ],
+      "source": "Pendiente",
+      "license": null,
+      "performance": null,
+      "aliasOf": null,
+      "original": null,
+      "files": []
+    },
+    {
+      "id": "V05",
+      "name": "Closing Shot",
+      "status": "BLOCKED",
+      "type": "video",
+      "priority": "P2",
+      "chapters": [
+        "07"
+      ],
+      "focalPoint": null,
+      "copySafeRect": null,
+      "behavior": "Toma continua prevista. Requiere reconstrucción de escena o generador con control verificado de geometría y cámara.",
+      "mobile": "C02",
+      "poster": "C01",
+      "fallback": "C01",
+      "altEs": null,
+      "dependencies": [
+        "C01"
+      ],
+      "source": "Pendiente",
+      "license": null,
+      "performance": null,
+      "aliasOf": null,
+      "original": null,
+      "files": []
+    },
+    {
+      "id": "N01",
+      "name": "North Arrival",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P4",
+      "chapters": [
+        "interlude"
+      ],
+      "focalPoint": [
+        0.55,
+        0.55
+      ],
+      "copySafeRect": null,
+      "behavior": "Generado con Canva AI (generate-image) usando H01 y A01 como referencia; espejado horizontalmente para respetar la orientación (desde el norte, la suite de nogal queda al oeste = derecha).",
+      "mobile": null,
+      "poster": null,
+      "fallback": "A03",
+      "altEs": "Llegada por el norte: muro de caliza con la puerta de entrada, volumen de nogal y un sendero de piedra que baja entre rocas al atardecer, con el lago y las montañas detrás.",
+      "dependencies": [
+        "H01",
+        "A01"
+      ],
+      "source": "Canva AI (generate-image), cuenta del usuario",
+      "license": "Salida de Canva AI sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/N01.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1680,
+        "height": 944,
+        "aspectRatio": "1680:944",
+        "bytes": 2103860,
+        "sha256": "40c50ab275f948c3dd19d7fd2abd1ece2cb8a18b76be4dd6a00f7b88d5760e0b"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/architecture/north-arrival.webp",
+          "url": "/assets/aether/architecture/north-arrival.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1680,
+          "height": 944,
+          "aspectRatio": "1680:944",
+          "bytes": 190436,
+          "sha256": "731570b014266d00a955ba8c48ab9a672dc54d8395f6fa9de0e19d213276c514"
+        },
+        {
+          "path": "public/assets/aether/architecture/north-arrival-960.webp",
+          "url": "/assets/aether/architecture/north-arrival-960.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 960,
+          "height": 539,
+          "aspectRatio": "960:539",
+          "bytes": 90846,
+          "sha256": "7ae5ea61e13aed17b113c5b0e6f46b71e2483383d3d9d11fac65ddfde5427fbe"
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "name": "Aerial · Blue Hour",
+      "status": "FINAL",
+      "type": "raster",
+      "priority": "P4",
+      "chapters": [
+        "06"
+      ],
+      "focalPoint": [
+        0.55,
+        0.45
+      ],
+      "copySafeRect": null,
+      "behavior": "Generado con Canva AI (generate-image) usando H01 y A01 como referencia; recortado a 1680×944.",
+      "mobile": null,
+      "poster": null,
+      "fallback": "A03",
+      "altEs": "Vista aérea en hora azul: la losa de caliza, el pabellón de vidrio iluminado entre la suite de nogal y el muro de caliza, la terraza y la piscina sobre la roca del lago.",
+      "dependencies": [
+        "H01",
+        "A01"
+      ],
+      "source": "Canva AI (generate-image), cuenta del usuario",
+      "license": "Salida de Canva AI sujeta a los términos aplicables de la cuenta.",
+      "performance": "Cargar a demanda.",
+      "aliasOf": null,
+      "original": {
+        "path": "production/aether/originals/N02.png",
+        "url": null,
+        "role": "production original",
+        "format": "PNG",
+        "width": 1680,
+        "height": 944,
+        "aspectRatio": "1680:944",
+        "bytes": 1647079,
+        "sha256": "b1c455a0f5559b314b1290e0d8ba4c22a217c1bff58233befa8b26743d310586"
+      },
+      "files": [
+        {
+          "path": "public/assets/aether/architecture/aerial-blue-hour.webp",
+          "url": "/assets/aether/architecture/aerial-blue-hour.webp",
+          "role": "primary",
+          "format": "WEBP",
+          "width": 1680,
+          "height": 944,
+          "aspectRatio": "1680:944",
+          "bytes": 113706,
+          "sha256": "ac80031a44a99807d28317c773269a3a2ae7710eadeab7907f15f07678cfe7c2"
+        },
+        {
+          "path": "public/assets/aether/architecture/aerial-blue-hour-960.webp",
+          "url": "/assets/aether/architecture/aerial-blue-hour-960.webp",
+          "role": "responsive",
+          "format": "WEBP",
+          "width": 960,
+          "height": 539,
+          "aspectRatio": "960:539",
+          "bytes": 51882,
+          "sha256": "6c0c33631975324c3dcb1dd1250762a55a6aa32b95a110b92e6195a0e634c8c8"
+        }
+      ]
+    }
+  ]
+}

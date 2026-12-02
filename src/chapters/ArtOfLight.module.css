@@ -1,0 +1,185 @@
+/* 04 · The Art of Light — an "instrument": the master frame on the left,
+   a control panel on the right. Deliberately different from the full-bleed
+   hero that shares the same golden-hour photograph. */
+.chapter {
+  position: relative;
+  background:
+    radial-gradient(80% 60% at 30% 40%, rgb(208 181 138 / 0.07), rgb(208 181 138 / 0) 70%),
+    var(--obsidian);
+}
+
+.stage {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding-top: calc(var(--header-h) + clamp(24px, 4vh, 48px));
+  padding-bottom: clamp(24px, 4vh, 48px);
+}
+
+.media { grid-column: 1 / span 8; display: grid; gap: 0.9rem; align-content: center; }
+.layers {
+  position: relative;
+  aspect-ratio: 1672 / 941;
+  width: 100%;
+  overflow: hidden;
+  background: var(--obsidian-2);
+  box-shadow: 0 40px 120px -40px rgb(0 0 0 / 0.7);
+}
+.layer { position: absolute; inset: 0; }
+.layer[data-role='base'] { z-index: 1; }
+.layer[data-role='incoming'] { z-index: 2; }
+.layer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 50%;
+}
+
+.edge {
+  position: absolute;
+  z-index: 3;
+  background: var(--champagne);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  box-shadow: 0 0 18px rgb(208 181 138 / 0.6);
+}
+.edge[data-axis='x'] { top: 0; bottom: 0; width: 1px; height: auto; }
+.edge[data-axis='y'] { left: 0; right: 0; height: 1px; width: auto; }
+
+.gl {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.panel {
+  grid-column: 9 / -1;
+  display: grid;
+  gap: 1.75rem;
+  align-content: center;
+}
+
+.copy { display: grid; gap: 1rem; }
+.title { font-size: clamp(2.5rem, 3.6vw, 4rem); }
+.readout { min-height: 9.5rem; }
+.hour {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.9rem;
+  margin-bottom: 0.5rem;
+}
+.hourName {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.6rem, 2vw, 2.1rem);
+  color: var(--champagne);
+}
+.hour .label { color: var(--ink-2); }
+.description { color: rgb(243 235 223 / 0.86); max-width: 40ch; }
+.error {
+  padding: 0.75rem 1rem;
+  border-left: 2px solid #e2a37d;
+  background: rgb(226 163 125 / 0.1);
+}
+
+.controls { display: grid; gap: 1.1rem; }
+.arc { width: min(240px, 100%); height: auto; overflow: visible; }
+
+.selector { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.5rem; }
+.option {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  align-items: center;
+  gap: 0.9rem;
+  min-height: 52px;
+  padding: 0.35rem 0.75rem 0.35rem 0.35rem;
+  border: 1px solid rgb(243 235 223 / 0.18);
+  background: transparent;
+  color: rgb(243 235 223 / 0.8);
+  text-align: left;
+  transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease, color var(--dur-fast) ease;
+}
+.option:hover { border-color: rgb(243 235 223 / 0.5); color: var(--ivory); }
+.option[aria-checked='true'] {
+  border-color: var(--champagne);
+  background: rgb(208 181 138 / 0.1);
+  color: var(--ivory);
+}
+.optionThumb { display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--obsidian-2); }
+.optionThumb img { width: 100%; height: 100%; object-fit: cover; }
+.optionText { display: grid; gap: 0.1rem; }
+.optionLabel { font-size: 0.9375rem; font-weight: 500; line-height: 1.2; }
+.optionHour { font-size: 0.8125rem; color: var(--ink-2); }
+
+.play {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 44px;
+  padding: 0 0.25rem;
+  border: 0;
+  background: none;
+  color: var(--ivory);
+  font-size: 0.9375rem;
+  text-decoration: underline;
+  text-decoration-color: rgb(243 235 223 / 0.4);
+  text-underline-offset: 5px;
+}
+.playIcon { width: 14px; height: 14px; fill: var(--champagne); overflow: visible; }
+
+.note { padding-block: 0 clamp(56px, 7vw, 104px); }
+.note p { max-width: 92ch; padding-top: 1.25rem; border-top: 1px solid rgb(243 235 223 / 0.1); }
+.note strong { color: var(--ivory); font-weight: 600; }
+
+/* Wide screens: panel gets a little more air. */
+@media (min-width: 1600px) {
+  .media { grid-column: 1 / span 9; }
+  .panel { grid-column: 10 / -1; }
+}
+
+/* Short laptop screens: keep frame + panel inside one viewport. */
+@media (min-width: 900px) and (max-height: 820px) {
+  .readout { min-height: 7rem; }
+  .panel { gap: 1rem; }
+  .arc { width: 170px; }
+}
+
+/* Compact: frame bleeds edge to edge as a 4:5 window; panel below. */
+@media (max-width: 899px) {
+  .stage { display: block; min-height: 0; padding-top: calc(var(--header-h) + 16px); }
+  .media { display: block; }
+  .layers { aspect-ratio: 4 / 5; max-height: 76svh; margin-inline: calc(var(--margin) * -1); width: auto; box-shadow: none; }
+  .selector { margin-top: 1rem; }
+  .panel { padding-top: 28px; }
+  .arc { justify-self: center; }
+  .selector { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .option { grid-template-columns: 1fr; gap: 0.4rem; padding: 0.35rem 0.35rem 0.6rem; }
+  .selector { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 600px) and (max-width: 899px) {
+  .layers { aspect-ratio: 16 / 10; }
+  .selector { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.sunHandle { cursor: grab; }
+.sunHandle:active { cursor: grabbing; }
+.layers { touch-action: pan-y; user-select: none; }
+/* No native image drag: the frame itself is the swipe surface. */
+.layers img { -webkit-user-drag: none; pointer-events: none; }
+
+/* Pinned day scene (desktop + motion): leave room for the cinema bars, show the scroll cue. */
+.scrollHint { display: none; color: var(--ink-2); }
+@media (min-width: 1024px) {
+  :global(html.motion) .stage { padding-bottom: calc(4.5vh + 16px); }
+  :global(html.motion) .scrollHint { display: block; }
+}

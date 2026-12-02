@@ -1,0 +1,35 @@
+{
+  "mode": "manual-cut",
+  "default": "golden",
+  "durationMs": 0,
+  "frames": [
+    {
+      "id": "morning",
+      "label": "Morning",
+      "asset": "L01",
+      "src": "/assets/aether/lighting/morning-960.webp",
+      "full": "/assets/aether/lighting/morning.webp"
+    },
+    {
+      "id": "golden",
+      "label": "Golden hour",
+      "asset": "L02",
+      "src": "/assets/aether/hero/arrival-960.webp",
+      "full": "/assets/aether/hero/arrival.webp"
+    },
+    {
+      "id": "blue",
+      "label": "Blue hour",
+      "asset": "L03",
+      "src": "/assets/aether/lighting/blue-hour-960.webp",
+      "full": "/assets/aether/lighting/blue-hour.webp"
+    },
+    {
+      "id": "night",
+      "label": "Night",
+      "asset": "L04",
+      "src": "/assets/aether/lighting/night-960.webp",
+      "full": "/assets/aether/lighting/night.webp"
+    }
+  ]
+}

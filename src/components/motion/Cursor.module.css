@@ -1,0 +1,57 @@
+.layer { position: fixed; inset: 0; z-index: 300; pointer-events: none; }
+.ring, .dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  will-change: transform;
+}
+.ring {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: -22px 0 0 -22px;
+  border: 1px solid rgb(243 235 223 / 0.7);
+  border-radius: 50%;
+  mix-blend-mode: difference;
+  transition: width 420ms var(--ease-out), height 420ms var(--ease-out), margin 420ms var(--ease-out),
+    background-color 300ms ease, border-color 300ms ease;
+}
+.ring[data-state='link'] {
+  width: 68px;
+  height: 68px;
+  margin: -34px 0 0 -34px;
+  border-color: rgb(243 235 223 / 0.95);
+}
+.ring[data-state='label'] {
+  width: 96px;
+  height: 96px;
+  margin: -48px 0 0 -48px;
+  background: var(--ivory);
+  border-color: var(--ivory);
+  mix-blend-mode: normal;
+}
+.label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--obsidian);
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity 250ms ease, transform 420ms var(--ease-out);
+}
+.ring[data-state='label'] .label { opacity: 1; transform: none; }
+.dot {
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  border-radius: 50%;
+  background: var(--hour-accent, var(--champagne));
+}
+.ring[data-pressed='1'] { transform-origin: center; scale: 0.82; }
+.ring[data-state='label'][data-pressed='1'] { scale: 0.92; }
+

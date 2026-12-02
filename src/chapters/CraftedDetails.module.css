@@ -1,0 +1,187 @@
+/* --- Default (no JS, compact, reduced motion): vertical editorial stack --- */
+.chapter { position: relative; }
+.pin { padding-block: var(--space-section); }
+.track {
+  display: grid;
+  row-gap: clamp(88px, 11vw, 180px);
+  max-width: var(--max);
+  margin-inline: auto;
+  padding-inline: var(--margin);
+}
+.intro { display: grid; gap: 1.5rem; max-width: 52rem; }
+.title { max-width: 14ch; }
+.lead { max-width: 38ch; }
+.hint { display: none; color: var(--accent); }
+.hint span { display: inline-block; margin-left: 0.5rem; animation: nudge 2.4s var(--ease-inout) 3; }
+@keyframes nudge { 50% { transform: translateX(8px); } }
+
+.panel {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+  align-items: end;
+}
+.frameButton {
+  grid-column: 1 / span 6;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+}
+.frameButton:focus-visible { outline-offset: 6px; }
+.frame {
+  display: block;
+  aspect-ratio: 1 / 1;
+  will-change: clip-path;
+}
+.frame img {
+  width: 114% !important;
+  max-width: none;
+  margin-left: -7%;
+  transition: transform 1.2s var(--ease-out);
+}
+.frameButton:hover .frame img { transform: scale(1.04); }
+.caption { grid-column: 8 / span 4; padding-bottom: 0.5rem; }
+.panel:nth-of-type(2) .frameButton { grid-column: 7 / span 5; grid-row: 1; }
+.panel:nth-of-type(2) .caption { grid-column: 1 / span 5; grid-row: 1; align-self: start; padding-top: 10%; }
+
+.numeral {
+  display: block;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(3rem, 5vw, 5rem);
+  line-height: 0.8;
+  color: var(--bronze);
+  margin-bottom: 1.25rem;
+}
+.name {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--fs-h3);
+  line-height: 1.05;
+  margin-bottom: 0.9rem;
+}
+.text { color: var(--ink-2); max-width: 36ch; margin-bottom: 1.4rem; }
+.specs div {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: 0.75rem;
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--rule);
+  font-size: var(--fs-small);
+}
+.specs dt { color: var(--accent); padding-top: 0.15rem; }
+
+.outro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.3em;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(3rem, 8vw, 8rem);
+  line-height: 1;
+  color: var(--bronze);
+}
+.outroMask { display: inline-block; overflow: hidden; padding-bottom: 0.1em; }
+.outroWord { display: inline-block; }
+
+/* --- Desktop with motion: one pinned horizontal walk ------------------- */
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  :global(html.motion) .pin {
+    height: 100vh;
+    height: 100svh;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+  }
+  :global(html.motion) .track {
+    display: flex;
+    align-items: center;
+    gap: clamp(64px, 7vw, 140px);
+    width: max-content;
+    max-width: none;
+    margin: 0;
+    padding: var(--header-h) 0 0 var(--margin);
+    will-change: transform;
+  }
+  :global(html.motion) .intro { width: min(40vw, 640px); flex: none; }
+  :global(html.motion) .hint { display: block; margin-top: 1rem; }
+  :global(html.motion) .panel {
+    flex: none;
+    display: flex;
+    align-items: flex-end;
+    gap: clamp(32px, 3.5vw, 64px);
+  }
+  :global(html.motion) .panel:nth-of-type(2) { align-items: flex-start; flex-direction: row-reverse; }
+  :global(html.motion) .frameButton { width: min(62svh, 46vw); }
+  :global(html.motion) .panel:nth-of-type(2) .frameButton { width: min(50svh, 38vw); }
+  :global(html.motion) .caption { width: 24rem; padding: 0; }
+  :global(html.motion) .panel:nth-of-type(2) .caption { padding-top: 4rem; }
+  :global(html.motion) .outro { flex: none; flex-direction: column; width: 40vw; padding-right: var(--margin); }
+}
+
+@media (max-width: 1023px) {
+  .frameButton { grid-column: 1 / span 7; }
+  .caption { grid-column: 8 / -1; }
+  .panel:nth-of-type(2) .frameButton { grid-column: 6 / -1; }
+  .panel:nth-of-type(2) .caption { grid-column: 1 / span 5; }
+}
+@media (max-width: 767px) {
+  .panel { grid-template-columns: 1fr; row-gap: 1.5rem; }
+  .frameButton, .caption,
+  .panel:nth-of-type(2) .frameButton, .panel:nth-of-type(2) .caption { grid-column: 1 / -1; grid-row: auto; padding-top: 0; }
+  .panel:nth-of-type(2) .frameButton { width: 80%; margin-left: auto; }
+}
+
+/* --- Full-screen viewer (Flip target) ------------------------------- */
+.viewer {
+  --focus: var(--champagne);
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  max-height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ivory);
+}
+.viewer::backdrop { background: rgb(23 26 24 / 0.94); animation: backdrop-in 500ms ease both; }
+@keyframes backdrop-in { from { opacity: 0; } }
+.viewerInner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 96px);
+  align-items: center;
+  min-height: 100%;
+  padding: clamp(24px, 5vh, 64px) var(--margin);
+}
+.viewerFrame { aspect-ratio: 1 / 1; max-height: 86svh; width: 100%; justify-self: end; max-width: 86svh; }
+.viewerFrame img { width: 100%; height: 100%; object-fit: cover; }
+.viewerText { display: grid; gap: 1.1rem; max-width: 30rem; justify-items: start; }
+.viewerTitle { font-family: var(--font-serif); font-weight: 400; font-size: clamp(2.5rem, 4.5vw, 4.5rem); line-height: 1; }
+.viewerBody { color: rgb(243 235 223 / 0.82); font-size: var(--fs-lead); line-height: 1.45; }
+.viewer .specs { width: 100%; margin-bottom: 0.75rem; }
+.viewer .specs div { border-color: rgb(208 181 138 / 0.3); }
+.viewer .specs dt { color: var(--champagne); }
+@media (max-width: 899px) {
+  .viewerInner { grid-template-columns: 1fr; align-content: start; }
+  .viewerFrame { max-width: none; justify-self: stretch; }
+}
+
+/* Loupe: circular 2.2x lens centred on the pointer, clipped by the macro's frame. */
+.loupe {
+  position: absolute;
+  left: -80px;
+  top: -80px;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 1px solid var(--champagne);
+  box-shadow: 0 0 0 4px rgb(23 26 24 / 0.35), 0 18px 40px -12px rgb(0 0 0 / 0.6);
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 3;
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="title description">
+  <title id="title">Vesper Lake Residence — south elevation</title>
+  <desc id="description">From left to right: a walnut suite, full-height bronze-framed glazing, and a solid limestone wall. A single flat overhanging slab joins all three.</desc>
+  <defs>
+    <pattern id="walnut" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#45382C"/>
+      <path d="M1 0v10m5 0V0" stroke="#80664D" stroke-width=".65"/>
+    </pattern>
+    <pattern id="stone" width="104" height="24" patternUnits="userSpaceOnUse">
+      <rect width="104" height="24" fill="#CEC0AA"/>
+      <path d="M0 8h104m-104 8h104M23 0v8m59 0v8m-42 0v8" stroke="#9A876E" stroke-opacity=".66" stroke-width=".75"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="360" fill="#F3EBDF"/>
+  <g fill="#171A18">
+    <text x="80" y="63" font-family="Georgia,serif" font-size="34">The lake façade</text>
+    <text x="81" y="91" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.5">SOUTH ELEVATION</text>
+  </g>
+  <g stroke="#51483E" stroke-width="1.3">
+    <rect x="90" y="151" width="192" height="95" fill="url(#walnut)"/>
+    <rect x="131" y="165" width="109" height="66" fill="#56605A"/>
+    <rect x="282" y="151" width="336" height="95" fill="#54655F"/>
+    <path d="M293 235l64-61h38l-64 61zm129 0 64-61h22l-64 61zm117 0 55-52h12l-55 52z" fill="#6C7D75" stroke="none"/>
+    <path d="M338 151v95m56-95v95m56-95v95m56-95v95m56-95v95" stroke="#272926" stroke-width="2.5"/>
+    <rect x="618" y="151" width="192" height="95" fill="url(#stone)"/>
+    <rect x="66" y="140" width="768" height="11" fill="#D9CDBA"/>
+    <path d="M66 246h768v9H66z" fill="#BFB097"/>
+  </g>
+  <path d="M90 262v17m192-17v17m336-17v17m192-17v17M90 271h720" stroke="#8C7053" stroke-width="1" fill="none"/>
+  <g fill="#51483E" font-family="Arial,sans-serif" font-size="14" text-anchor="middle">
+    <text x="186" y="301">Walnut · 8 m</text>
+    <text x="450" y="301">Bronze and glass · 14 m</text>
+    <text x="714" y="301">Limestone · 8 m</text>
+    <text x="450" y="333" letter-spacing="1">ILLUSTRATIVE · FICTIONAL DIMENSIONS</text>
+  </g>
+</svg>

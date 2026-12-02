@@ -1,0 +1,11 @@
+.canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: var(--z-lens);
+  pointer-events: none;
+}
+@media (max-width: 1023.98px), (prefers-reduced-motion: reduce) {
+  .canvas { display: none; }
+}
