@@ -244,7 +244,7 @@ html.is-loading, html.is-loading body { overflow: hidden; }
 /* --- Hero pre-hydration states -------------------------------------
    `motion` is added by an inline script only when JS runs and the user
    accepts motion; a 4 s failsafe removes it if the bundle never starts. */
-/* Desktop only: on compact screens the hero is visible from the HTML (LCP). */
+/* Desktop only: on compact screens nothing waits for JavaScript (the phone entrance is pure CSS). */
 @media (min-width: 1024px) {
   .motion [data-hero-hide] { visibility: hidden; }
 }

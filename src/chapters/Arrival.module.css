@@ -218,6 +218,36 @@
   .meta { display: none; }
 }
 
+/* Phones/tablets: a pure-CSS entrance that starts at first paint (no JS, nothing hidden until
+   hydration, so LCP is untouched). The photograph settles, a line is drawn across it, the wordmark
+   rises letter by letter, the copy and buttons follow, and one sweep of low sun crosses the glass.
+   Desktop does the same with GSAP on the same elements. */
+@media (max-width: 1023.98px) and (prefers-reduced-motion: no-preference) {
+  :global(.motion) .media img { animation: hero-settle 2.8s var(--ease-out) both; transform-origin: 60% 55%; }
+  :global(.motion) .scrim { animation: hero-scrim 2.2s ease-out both; }
+  :global(.motion) .slab { animation: hero-line 1.5s var(--ease-inout) 0.1s both; }
+  :global(.motion) .char { animation: hero-rise 1.1s var(--ease-out) both; }
+  :global(.motion) .charMask:nth-child(1) .char { animation-delay: 0.25s; }
+  :global(.motion) .charMask:nth-child(2) .char { animation-delay: 0.31s; }
+  :global(.motion) .charMask:nth-child(3) .char { animation-delay: 0.37s; }
+  :global(.motion) .charMask:nth-child(4) .char { animation-delay: 0.43s; }
+  :global(.motion) .charMask:nth-child(5) .char { animation-delay: 0.49s; }
+  :global(.motion) .charMask:nth-child(6) .char { animation-delay: 0.55s; }
+  :global(.motion) .eyebrow { animation: hero-fade 0.9s var(--ease-out) 0.2s both; }
+  :global(.motion) .tagline { animation: hero-fade 0.8s var(--ease-out) 0.45s both; }
+  :global(.motion) .lead { animation: hero-lift 0.9s var(--ease-out) 0.1s both; } /* transform only: the paragraph is the LCP text, so it must stay visible */
+  :global(.motion) .actions { animation: hero-fade 0.8s var(--ease-out) 0.45s both; }
+  :global(.motion) .meta { animation: hero-fade 0.8s var(--ease-out) 0.6s both; }
+  :global(.motion) .glint { visibility: visible; animation: hero-glint 1.9s var(--ease-inout) 0.7s both; }
+}
+@keyframes hero-settle { from { transform: scale(1.16); } to { transform: scale(1); } }
+@keyframes hero-scrim { from { opacity: 0; } to { opacity: 1; } }
+@keyframes hero-line { 0% { opacity: 1; transform: scaleX(0); } 55% { opacity: 1; transform: scaleX(1); } 100% { opacity: 0; transform: scaleX(1); } }
+@keyframes hero-rise { from { transform: translateY(112%) rotate(6deg); } to { transform: none; } }
+@keyframes hero-lift { from { transform: translateY(14px); } to { transform: none; } }
+@keyframes hero-fade { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes hero-glint { 0% { opacity: 1; transform: translateX(-120%); } 100% { opacity: 1; transform: translateX(360%); } }
+
 /* One sweep of low sun across the glass when the frame settles (decorative). */
 .glint {
   position: absolute;

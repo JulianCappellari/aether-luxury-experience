@@ -34,6 +34,7 @@ export function Arrival() {
       // Compact screens: no entry choreography — the hero is the LCP and shows at once.
       mm.add(MQ.compactMotion, () => {
         document.documentElement.classList.add('hero-ready');
+        // The phone entrance is pure CSS (Arrival.module.css): nothing waits for hydration, so LCP is unchanged.
         return () => document.documentElement.classList.remove('hero-ready');
       });
 

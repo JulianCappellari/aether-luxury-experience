@@ -28,10 +28,11 @@ export function ResponsivePicture({
   }
   return (
     <picture className={className}>
-      {portrait && <source media={PORTRAIT_QUERY} type="image/avif" srcSet={avifSrcSet(portrait)} sizes="100vw" />}
-      {portrait && <source media={PORTRAIT_QUERY} type="image/webp"srcSet={srcSet(portrait)} sizes="100vw" />}
+      {portrait && !priority && <source media={PORTRAIT_QUERY} type="image/avif" srcSet={avifSrcSet(portrait)} sizes="100vw" />}
+      {portrait && <source media={PORTRAIT_QUERY} type="image/webp" srcSet={srcSet(portrait)} sizes="100vw" />}
       {portrait?.jpeg && <source media={PORTRAIT_QUERY} srcSet={portrait.jpeg.src} />}
-      <source type="image/avif" srcSet={avifSrcSet(asset)} sizes={sizes} />
+      {/* The LCP hero keeps WebP: AVIF decode costs more main-thread time on slow phones. */}
+      {!priority && <source type="image/avif" srcSet={avifSrcSet(asset)} sizes={sizes} />}
       <source type="image/webp" srcSet={srcSet(asset)} sizes={sizes} />
       <img
         className={imgClassName}

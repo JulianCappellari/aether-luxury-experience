@@ -35,7 +35,7 @@ export function PrivateViewing() {
           .fromTo(q(`.${s.headline} > *`), { autoAlpha: 0, y: 36 }, { autoAlpha: 1, y: 0, stagger: 0.08, duration: 0.35, ease: 'power3.out' }, 0.85)
           .to({}, { duration: 0.25 });
         const st = ScrollTrigger.create({
-          trigger: q(`.${s.strip}`)[0], start: 'top top', end: '+=170%', pin: true, scrub: 0.6, animation: tl, anticipatePin: 1,
+          trigger: q(`.${s.strip}`)[0], start: 'top top', end: '+=170%', pin: true, pinType: 'transform', scrub: 0.6, animation: tl, anticipatePin: 1,
         });
         return () => { st.kill(); tl.kill(); setStaged(false); };
       });
