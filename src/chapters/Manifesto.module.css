@@ -123,3 +123,14 @@
   color: var(--accent);
   visibility: hidden;
 }
+
+/* Phones and tablets (no pinned dive): let the statement use the full column and make the cut-out
+   word fill the width, so the interlude reads as a deliberate poster instead of a half-empty column. */
+@media (max-width: 1023.98px) {
+  .manifesto:not([data-staged]) .statement {
+    max-width: none;
+    font-size: clamp(2.2rem, 9.4vw, 4.4rem);
+    line-height: 1.1;
+  }
+  .manifesto:not([data-staged]) .zoomWord { font-size: clamp(4rem, 36vw, 24rem); }
+}
